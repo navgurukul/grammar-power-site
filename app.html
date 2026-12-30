@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Grammar Power: English grammar with explanations in Hindi, Marathi and Gujarati</title>
+  <meta name="description" content="Free English grammar practice from NavGurukul. Short lessons, practice questions and mock exams, with explanations in Hindi, Hinglish, Marathi and Gujarati. No sign-up, no ads.">
+  <meta name="theme-color" content="#F3F9EB">
+  <link rel="icon" href="icon.png">
+  <link rel="canonical" href="https://grammar.navgurukul.org/">
+  <meta property="og:title" content="Grammar Power: English grammar in your language">
+  <meta property="og:description" content="Free English grammar lessons and practice with explanations in your language. No sign-up, no ads.">
+  <meta property="og:image" content="https://grammar.navgurukul.org/icon.png">
+  <script>
+    // The app needs WebAssembly GC (Chrome 119, Safari 18.2, Firefox 120). Ask first, with the smallest module that uses it,
+    // so an old browser gets a message (#stuck) and doesn't download the app for nothing.
+    window.appGc = false;
+    try { appGc = WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0])); } catch (e) {}
+    // Every file the app needs starts downloading now, all together. Otherwise each is only asked for once the one before
+    // it has arrived and run. The build writes the list here, [path, size in KB]: names and sizes change (build.gradle.kts).
+    window.appParts = [['6e23e5428398b92da386.wasm', 3251], ['8418c070e8c801e951da.wasm', 1103], ['composeResources/org.navgurukul.grammarpower.resources/font/baloo2_bold.ttf', 24], ['composeResources/org.navgurukul.grammarpower.resources/font/baloo2_extrabold.ttf', 23], ['composeResources/org.navgurukul.grammarpower.resources/font/synonym_bold.otf', 24], ['composeResources/org.navgurukul.grammarpower.resources/font/synonym_medium.otf', 28], ['composeResources/org.navgurukul.grammarpower.resources/font/synonym_regular.otf', 28], ['composeResources/org.navgurukul.grammarpower.resources/font/synonym_semibold.otf', 29], ['composeResources/org.navgurukul.grammarpower.web.resources/files/NotoSansDevanagari-Bold.ttf', 90], ['composeResources/org.navgurukul.grammarpower.web.resources/files/NotoSansDevanagari-Regular.ttf', 87], ['composeResources/org.navgurukul.grammarpower.web.resources/files/NotoSansGujarati-Bold.ttf', 72], ['composeResources/org.navgurukul.grammarpower.web.resources/files/NotoSansGujarati-Regular.ttf', 71], ['content/bank.csv', 49], ['content/bank/active-passive.csv', 25], ['content/bank/advanced-passive.csv', 18], ['content/bank/adverbs.csv', 22], ['content/bank/articles.csv', 21], ['content/bank/be-verbs.csv', 18], ['content/bank/causative.csv', 21], ['content/bank/choosing-tenses.csv', 21], ['content/bank/cleft-sentences.csv', 16], ['content/bank/common-mistakes.csv', 22], ['content/bank/comparatives.csv', 23], ['content/bank/conditionals.csv', 24], ['content/bank/confusing-pairs.csv', 23], ['content/bank/conjunctions.csv', 23], ['content/bank/countable-uncountable.csv', 16], ['content/bank/dependent-prepositions.csv', 15], ['content/bank/direct-indirect.csv', 23], ['content/bank/ed-ing-adjectives.csv', 20], ['content/bank/embedded-questions.csv', 16], ['content/bank/formal-connectors.csv', 23], ['content/bank/future-continuous-perfect.csv', 22], ['content/bank/future-simple.csv', 23], ['content/bank/gerunds-infinitives.csv', 22], ['content/bank/had-better-would-rather.csv', 16], ['content/bank/has-have.csv', 18], ['content/bank/imperatives.csv', 17], ['content/bank/inversion-emphasis.csv', 17], ['content/bank/mixed-conditionals.csv', 19], ['content/bank/modals-deduction.csv', 17], ['content/bank/modals-past.csv', 21], ['content/bank/modals.csv', 23], ['content/bank/natural-english.csv', 22], ['content/bank/negatives.csv', 22], ['content/bank/nouns-pronouns.csv', 23], ['content/bank/participle-clauses.csv', 19], ['content/bank/past-continuous.csv', 23], ['content/bank/past-perfect.csv', 23], ['content/bank/past-simple.csv', 21], ['content/bank/phrasal-verbs.csv', 22], ['content/bank/polite-english.csv', 20], ['content/bank/possessive-s.csv', 20], ['content/bank/prepositions-movement.csv', 21], ['content/bank/prepositions-place.csv', 20], ['content/bank/prepositions-time.csv', 18], ['content/bank/present-continuous.csv', 22], ['content/bank/present-perfect-continuous.csv', 20], ['content/bank/present-perfect.csv', 22], ['content/bank/present-simple.csv', 21], ['content/bank/quantifiers-determiners.csv', 17], ['content/bank/question-tags.csv', 19], ['content/bank/questions.csv', 20], ['content/bank/relative-clauses.csv', 18], ['content/bank/reporting-verbs.csv', 17], ['content/bank/singular-plural.csv', 20], ['content/bank/some-any-much-many.csv', 17], ['content/bank/subject-verb-agreement.csv', 20], ['content/bank/there-is-are.csv', 17], ['content/bank/this-that.csv', 19], ['content/bank/too-enough.csv', 21], ['content/bank/used-to.csv', 21], ['content/bank/wishes.csv', 20], ['content/examples/college.csv', 34], ['content/examples/cricket.csv', 34], ['content/examples/health.csv', 40], ['content/examples/interview.csv', 39], ['content/examples/kitchen.csv', 37], ['content/examples/money.csv', 35], ['content/examples/movies.csv', 36], ['content/examples/office.csv', 36], ['content/examples/science.csv', 37], ['content/examples/tech.csv', 35], ['content/examples/travel.csv', 35], ['content/examples/village.csv', 36], ['content/files.txt', 2], ['content/index.csv', 1], ['content/lessons.csv', 192], ['content/placement.csv', 1], ['content/questions.csv', 213], ['content/recent.csv', 48], ['content/themes.csv', 3], ['content/topics.csv', 7], ['content/tr/gu/active-passive.csv', 20], ['content/tr/gu/advanced-passive.csv', 14], ['content/tr/gu/adverbs.csv', 18], ['content/tr/gu/articles.csv', 17], ['content/tr/gu/be-verbs.csv', 15], ['content/tr/gu/causative.csv', 17], ['content/tr/gu/choosing-tenses.csv', 17], ['content/tr/gu/cleft-sentences.csv', 13], ['content/tr/gu/common-mistakes.csv', 18], ['content/tr/gu/comparatives.csv', 18], ['content/tr/gu/conditionals.csv', 19], ['content/tr/gu/confusing-pairs.csv', 19], ['content/tr/gu/conjunctions.csv', 19], ['content/tr/gu/countable-uncountable.csv', 12], ['content/tr/gu/dependent-prepositions.csv', 12], ['content/tr/gu/direct-indirect.csv', 19], ['content/tr/gu/ed-ing-adjectives.csv', 16], ['content/tr/gu/embedded-questions.csv', 13], ['content/tr/gu/formal-connectors.csv', 19], ['content/tr/gu/future-continuous-perfect.csv', 16], ['content/tr/gu/future-simple.csv', 17], ['content/tr/gu/gerunds-infinitives.csv', 17], ['content/tr/gu/had-better-would-rather.csv', 12], ['content/tr/gu/has-have.csv', 14], ['content/tr/gu/imperatives.csv', 12], ['content/tr/gu/inversion-emphasis.csv', 14], ['content/tr/gu/mixed-conditionals.csv', 16], ['content/tr/gu/modals-deduction.csv', 13], ['content/tr/gu/modals-past.csv', 16], ['content/tr/gu/modals.csv', 18], ['content/tr/gu/natural-english.csv', 17], ['content/tr/gu/negatives.csv', 17], ['content/tr/gu/nouns-pronouns.csv', 19], ['content/tr/gu/participle-clauses.csv', 16], ['content/tr/gu/past-continuous.csv', 18], ['content/tr/gu/past-perfect.csv', 18], ['content/tr/gu/past-simple.csv', 16], ['content/tr/gu/phrasal-verbs.csv', 19], ['content/tr/gu/polite-english.csv', 15], ['content/tr/gu/possessive-s.csv', 17], ['content/tr/gu/prepositions-movement.csv', 17], ['content/tr/gu/prepositions-place.csv', 18], ['content/tr/gu/prepositions-time.csv', 15], ['content/tr/gu/present-continuous.csv', 17], ['content/tr/gu/present-perfect-continuous.csv', 16], ['content/tr/gu/present-perfect.csv', 18], ['content/tr/gu/present-simple.csv', 16], ['content/tr/gu/quantifiers-determiners.csv', 14], ['content/tr/gu/question-tags.csv', 15], ['content/tr/gu/questions.csv', 16], ['content/tr/gu/relative-clauses.csv', 15], ['content/tr/gu/reporting-verbs.csv', 13], ['content/tr/gu/singular-plural.csv', 16], ['content/tr/gu/some-any-much-many.csv', 13], ['content/tr/gu/subject-verb-agreement.csv', 16], ['content/tr/gu/there-is-are.csv', 13], ['content/tr/gu/this-that.csv', 16], ['content/tr/gu/too-enough.csv', 18], ['content/tr/gu/used-to.csv', 16], ['content/tr/gu/wishes.csv', 16], ['content/tr/hi/active-passive.csv', 20], ['content/tr/hi/advanced-passive.csv', 14], ['content/tr/hi/adverbs.csv', 18], ['content/tr/hi/articles.csv', 18], ['content/tr/hi/be-verbs.csv', 15], ['content/tr/hi/causative.csv', 17], ['content/tr/hi/choosing-tenses.csv', 17], ['content/tr/hi/cleft-sentences.csv', 13], ['content/tr/hi/common-mistakes.csv', 18], ['content/tr/hi/comparatives.csv', 18], ['content/tr/hi/conditionals.csv', 19], ['content/tr/hi/confusing-pairs.csv', 19], ['content/tr/hi/conjunctions.csv', 20], ['content/tr/hi/countable-uncountable.csv', 13], ['content/tr/hi/dependent-prepositions.csv', 12], ['content/tr/hi/direct-indirect.csv', 19], ['content/tr/hi/ed-ing-adjectives.csv', 16], ['content/tr/hi/embedded-questions.csv', 13], ['content/tr/hi/formal-connectors.csv', 19], ['content/tr/hi/future-continuous-perfect.csv', 16], ['content/tr/hi/future-simple.csv', 17], ['content/tr/hi/gerunds-infinitives.csv', 17], ['content/tr/hi/had-better-would-rather.csv', 12], ['content/tr/hi/has-have.csv', 15], ['content/tr/hi/imperatives.csv', 12], ['content/tr/hi/inversion-emphasis.csv', 14], ['content/tr/hi/mixed-conditionals.csv', 16], ['content/tr/hi/modals-deduction.csv', 14], ['content/tr/hi/modals-past.csv', 16], ['content/tr/hi/modals.csv', 18], ['content/tr/hi/natural-english.csv', 17], ['content/tr/hi/negatives.csv', 17], ['content/tr/hi/nouns-pronouns.csv', 19], ['content/tr/hi/participle-clauses.csv', 16], ['content/tr/hi/past-continuous.csv', 18], ['content/tr/hi/past-perfect.csv', 18], ['content/tr/hi/past-simple.csv', 16], ['content/tr/hi/phrasal-verbs.csv', 19], ['content/tr/hi/polite-english.csv', 15], ['content/tr/hi/possessive-s.csv', 18], ['content/tr/hi/prepositions-movement.csv', 17], ['content/tr/hi/prepositions-place.csv', 18], ['content/tr/hi/prepositions-time.csv', 15], ['content/tr/hi/present-continuous.csv', 17], ['content/tr/hi/present-perfect-continuous.csv', 16], ['content/tr/hi/present-perfect.csv', 18], ['content/tr/hi/present-simple.csv', 16], ['content/tr/hi/quantifiers-determiners.csv', 14], ['content/tr/hi/question-tags.csv', 15], ['content/tr/hi/questions.csv', 17], ['content/tr/hi/relative-clauses.csv', 15], ['content/tr/hi/reporting-verbs.csv', 13], ['content/tr/hi/singular-plural.csv', 16], ['content/tr/hi/some-any-much-many.csv', 14], ['content/tr/hi/subject-verb-agreement.csv', 16], ['content/tr/hi/there-is-are.csv', 14], ['content/tr/hi/this-that.csv', 16], ['content/tr/hi/too-enough.csv', 18], ['content/tr/hi/used-to.csv', 16], ['content/tr/hi/wishes.csv', 16], ['content/tr/hinglish/active-passive.csv', 18], ['content/tr/hinglish/advanced-passive.csv', 13], ['content/tr/hinglish/adverbs.csv', 15], ['content/tr/hinglish/articles.csv', 15], ['content/tr/hinglish/be-verbs.csv', 13], ['content/tr/hinglish/causative.csv', 15], ['content/tr/hinglish/choosing-tenses.csv', 15], ['content/tr/hinglish/cleft-sentences.csv', 12], ['content/tr/hinglish/common-mistakes.csv', 15], ['content/tr/hinglish/comparatives.csv', 15], ['content/tr/hinglish/conditionals.csv', 16], ['content/tr/hinglish/confusing-pairs.csv', 16], ['content/tr/hinglish/conjunctions.csv', 16], ['content/tr/hinglish/countable-uncountable.csv', 11], ['content/tr/hinglish/dependent-prepositions.csv', 11], ['content/tr/hinglish/direct-indirect.csv', 16], ['content/tr/hinglish/ed-ing-adjectives.csv', 14], ['content/tr/hinglish/embedded-questions.csv', 12], ['content/tr/hinglish/formal-connectors.csv', 16], ['content/tr/hinglish/future-continuous-perfect.csv', 14], ['content/tr/hinglish/future-simple.csv', 15], ['content/tr/hinglish/gerunds-infinitives.csv', 15], ['content/tr/hinglish/had-better-would-rather.csv', 10], ['content/tr/hinglish/has-have.csv', 12], ['content/tr/hinglish/imperatives.csv', 11], ['content/tr/hinglish/inversion-emphasis.csv', 12], ['content/tr/hinglish/mixed-conditionals.csv', 13], ['content/tr/hinglish/modals-deduction.csv', 12], ['content/tr/hinglish/modals-past.csv', 14], ['content/tr/hinglish/modals.csv', 16], ['content/tr/hinglish/natural-english.csv', 14], ['content/tr/hinglish/negatives.csv', 15], ['content/tr/hinglish/nouns-pronouns.csv', 16], ['content/tr/hinglish/participle-clauses.csv', 14], ['content/tr/hinglish/past-continuous.csv', 15], ['content/tr/hinglish/past-perfect.csv', 15], ['content/tr/hinglish/past-simple.csv', 14], ['content/tr/hinglish/phrasal-verbs.csv', 16], ['content/tr/hinglish/polite-english.csv', 13], ['content/tr/hinglish/possessive-s.csv', 15], ['content/tr/hinglish/prepositions-movement.csv', 15], ['content/tr/hinglish/prepositions-place.csv', 15], ['content/tr/hinglish/prepositions-time.csv', 13], ['content/tr/hinglish/present-continuous.csv', 14], ['content/tr/hinglish/present-perfect-continuous.csv', 14], ['content/tr/hinglish/present-perfect.csv', 16], ['content/tr/hinglish/present-simple.csv', 14], ['content/tr/hinglish/quantifiers-determiners.csv', 12], ['content/tr/hinglish/question-tags.csv', 13], ['content/tr/hinglish/questions.csv', 14], ['content/tr/hinglish/relative-clauses.csv', 13], ['content/tr/hinglish/reporting-verbs.csv', 11], ['content/tr/hinglish/singular-plural.csv', 14], ['content/tr/hinglish/some-any-much-many.csv', 12], ['content/tr/hinglish/subject-verb-agreement.csv', 14], ['content/tr/hinglish/there-is-are.csv', 12], ['content/tr/hinglish/this-that.csv', 13], ['content/tr/hinglish/too-enough.csv', 15], ['content/tr/hinglish/used-to.csv', 14], ['content/tr/hinglish/wishes.csv', 13], ['content/tr/mr/active-passive.csv', 21], ['content/tr/mr/advanced-passive.csv', 15], ['content/tr/mr/adverbs.csv', 18], ['content/tr/mr/articles.csv', 18], ['content/tr/mr/be-verbs.csv', 16], ['content/tr/mr/causative.csv', 17], ['content/tr/mr/choosing-tenses.csv', 18], ['content/tr/mr/cleft-sentences.csv', 14], ['content/tr/mr/common-mistakes.csv', 18], ['content/tr/mr/comparatives.csv', 18], ['content/tr/mr/conditionals.csv', 19], ['content/tr/mr/confusing-pairs.csv', 20], ['content/tr/mr/conjunctions.csv', 20], ['content/tr/mr/countable-uncountable.csv', 13], ['content/tr/mr/dependent-prepositions.csv', 13], ['content/tr/mr/direct-indirect.csv', 19], ['content/tr/mr/ed-ing-adjectives.csv', 17], ['content/tr/mr/embedded-questions.csv', 13], ['content/tr/mr/formal-connectors.csv', 20], ['content/tr/mr/future-continuous-perfect.csv', 16], ['content/tr/mr/future-simple.csv', 18], ['content/tr/mr/gerunds-infinitives.csv', 17], ['content/tr/mr/had-better-would-rather.csv', 12], ['content/tr/mr/has-have.csv', 15], ['content/tr/mr/imperatives.csv', 12], ['content/tr/mr/inversion-emphasis.csv', 14], ['content/tr/mr/mixed-conditionals.csv', 16], ['content/tr/mr/modals-deduction.csv', 14], ['content/tr/mr/modals-past.csv', 17], ['content/tr/mr/modals.csv', 18], ['content/tr/mr/natural-english.csv', 18], ['content/tr/mr/negatives.csv', 17], ['content/tr/mr/nouns-pronouns.csv', 19], ['content/tr/mr/participle-clauses.csv', 17], ['content/tr/mr/past-continuous.csv', 18], ['content/tr/mr/past-perfect.csv', 18], ['content/tr/mr/past-simple.csv', 16], ['content/tr/mr/phrasal-verbs.csv', 19], ['content/tr/mr/polite-english.csv', 15], ['content/tr/mr/possessive-s.csv', 18], ['content/tr/mr/prepositions-movement.csv', 18], ['content/tr/mr/prepositions-place.csv', 18], ['content/tr/mr/prepositions-time.csv', 16], ['content/tr/mr/present-continuous.csv', 17], ['content/tr/mr/present-perfect-continuous.csv', 16], ['content/tr/mr/present-perfect.csv', 19], ['content/tr/mr/present-simple.csv', 17], ['content/tr/mr/quantifiers-determiners.csv', 14], ['content/tr/mr/question-tags.csv', 15], ['content/tr/mr/questions.csv', 17], ['content/tr/mr/relative-clauses.csv', 15], ['content/tr/mr/reporting-verbs.csv', 13], ['content/tr/mr/singular-plural.csv', 16], ['content/tr/mr/some-any-much-many.csv', 14], ['content/tr/mr/subject-verb-agreement.csv', 16], ['content/tr/mr/there-is-are.csv', 14], ['content/tr/mr/this-that.csv', 16], ['content/tr/mr/too-enough.csv', 18], ['content/tr/mr/used-to.csv', 16], ['content/tr/mr/wishes.csv', 16], ['content/tr_gu.csv', 42], ['content/tr_hi.csv', 43], ['content/tr_hinglish.csv', 37], ['content/tr_mr.csv', 44], ['content/verbs.csv', 14], ['content/version.txt', 1], ['content/words.csv', 35], ['grammarpower.js', 100]];
+    window.appEarly = {};
+    // Which lesson files are needed before the first screen (Main.kt asks too, WebLessons.kt). The rest come when they are
+    // used: a lesson's other questions, other languages and other themes. Progress is saved as "s<tab>language<tab>hi" lines.
+    (function () {
+      var saved = '';
+      try { saved = localStorage.getItem('grammarpower.progress') || ''; } catch (e) {}
+      function value(k) { var m = new RegExp('^s\\t' + k + '\\t(.+)$', 'm').exec(saved); return m && m[1]; }
+      var lang = value('language'), theme = value('theme');
+      window.appFirst = function (f) {
+        var m = /^content\/(?:tr_(\w+)|tr\/(\w+)\/(.+)|bank\/(.+)|examples\/(.+))\.csv$/.exec(f);
+        if (!m) return true;
+        if (m[1]) return m[1] === lang;
+        if (m[5]) return m[5] === theme;
+        return (!m[2] || m[2] === lang) && saved.indexOf(m[3] || m[4]) >= 0;
+      };
+    })();
+    if (appGc) appParts.forEach(function (p) {
+      var f = p[0];
+      if (/^content\//.test(f)) {
+        if (!appFirst(f)) { p[1] = 0; return; }
+        var r = appEarly[f] = fetch(f, { cache: 'no-cache' });
+        r.catch(function () {}); // Main.kt asks again
+      } else if (!/\.js$/.test(f)) {
+        var l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = f; document.head.appendChild(l);
+      }
+    });
+  </script>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #F3F9EB; }
+    /* Ella waits with the learner while the app downloads (Main.kt's hideLoader removes #loading once it draws). */
+    #app { position: fixed; inset: 0; }
+    #loading { position: fixed; inset: 0; z-index: 1; background: #F3F9EB; transition: opacity .2s; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      font: 600 18px system-ui, sans-serif; color: #262626; gap: 10px; text-align: center; padding: 24px; box-sizing: border-box; }
+    #loading .ella { width: 180px; height: auto; overflow: visible; animation: ella-float 4.2s ease-in-out infinite; }
+    #loading .shadow { width: 120px; height: 12px; border-radius: 50%; background: rgba(147, 71, 221, .14); margin-top: -6px;
+      animation: ella-shadow 4.2s ease-in-out infinite; }
+    #loading .eyes { transform-box: fill-box; transform-origin: center; animation: ella-blink 3.9s infinite; }
+    #loading .ear-l, #loading .ear-r { transform-box: fill-box; transform-origin: 50% 90%; animation: ella-ear 1.3s ease-in-out infinite alternate; }
+    #loading .ear-r { animation-direction: alternate-reverse; }
+    #loading .name { font-size: 22px; font-weight: 800; margin-top: 10px; }
+    #loading .line { font-weight: 500; font-size: 15px; color: #555; min-height: 1.4em; transition: opacity .3s; }
+    #loading .bar { width: 200px; height: 8px; border-radius: 4px; background: #E1E8D6; overflow: hidden; margin-top: 4px; }
+    #loading .bar i { display: block; height: 100%; border-radius: 4px; background: #9347DD; transform-origin: 0 50%; transform: scaleX(.03); transition: transform .4s ease-out; }
+    #loading.done { opacity: 0; pointer-events: none; }
+    #loading.stopped .ella, #loading.stopped .shadow { animation: none; }
+    #loading.stopped .line, #loading.stopped .bar, #stuck[hidden], #stuck [hidden] { display: none; }
+    #stuck { max-width: 420px; font-weight: 500; font-size: 16px; line-height: 1.5; }
+    #stuck p { margin: 6px 0; }
+    #stuck a, #stuck button { display: inline-block; margin: 8px 4px; padding: 12px 22px; border: 0; border-radius: 26px; background: #9347DD; color: #fff;
+      font: 600 16px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+    @keyframes ella-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    @keyframes ella-shadow { 0%, 100% { transform: scaleX(1); opacity: 1; } 50% { transform: scaleX(.82); opacity: .6; } }
+    @keyframes ella-blink { 0%, 92%, 100% { transform: scaleY(1); } 94.5% { transform: scaleY(.1); } }
+    @keyframes ella-ear { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+    @media (prefers-reduced-motion: reduce) { #loading *, #loading { animation: none !important; } }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="loading" role="status" aria-live="polite">
+    <svg class="ella" viewBox="0 -4 200 104" aria-hidden="true">
+      <path class="ear-l" fill="#9347DD" d="M68 30C64 6 78-2 82 10C86 20 82 28 80 32Z"/>
+      <path class="ear-r" fill="#9347DD" d="M132 30C136 6 122-2 118 10C114 20 118 28 120 32Z"/>
+      <path fill="#9347DD" d="M0 100C8 35 50 18 100 18C150 18 192 35 200 100Z"/>
+      <circle cx="74" cy="70" r="7" fill="#FF3181" fill-opacity=".25"/><circle cx="126" cy="70" r="7" fill="#FF3181" fill-opacity=".25"/>
+      <g class="eyes"><circle cx="85.5" cy="56" r="4.1" fill="#262626"/><circle cx="114.5" cy="56" r="4.1" fill="#262626"/>
+        <circle cx="86.7" cy="54.6" r="1.4" fill="#fff"/><circle cx="115.7" cy="54.6" r="1.4" fill="#fff"/></g>
+      <path d="M92 66.6Q100 75.8 108 66.6" fill="none" stroke="#262626" stroke-width="3.3" stroke-linecap="round"/>
+    </svg>
+    <div class="shadow"></div>
+    <div class="name">Grammar Power</div>
+    <div class="line" id="loading-line">Ella is getting things ready…</div>
+    <div class="bar" id="loading-bar" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+    <noscript>Grammar Power needs JavaScript turned on.</noscript>
+    <!-- Shown instead of the bar when the app can't start: an old browser, or a download that failed. -->
+    <div id="stuck" role="alert" hidden>
+      <div id="stuck-old" hidden>
+        <p>Grammar Power can't run in this browser. Update your browser and open it again. On an iPhone, update iOS.</p>
+        <p lang="hi">यह ऐप इस ब्राउज़र में नहीं चलता। ब्राउज़र अपडेट करके फिर खोलिए।</p>
+        <a href="https://play.google.com/store/apps/details?id=org.navgurukul.grammarpower">Get the Android app</a>
+      </div>
+      <div id="stuck-net" hidden>
+        <p>Grammar Power couldn't load. Check your internet and try again.</p>
+        <p lang="hi">ऐप पूरा नहीं खुला। इंटरनेट देखिए और फिर कोशिश कीजिए।</p>
+        <button onclick="location.reload()">Try again</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Ella's lines and the bar while the app downloads. Main.kt's hideLoader ends it, once the first screen is drawn.
+    (function () {
+      var el = document.getElementById('loading-line'), box = document.getElementById('loading'), bar = document.getElementById('loading-bar');
+      var lines = ["Opening your lessons…", "Warming up the practice questions…", "Almost there…"], slow = ["The first visit takes a little longer. Next time it opens fast.", "Still downloading. Keep this page open."], n = -1;
+      var talk = setInterval(function () {
+        if (!document.getElementById('loading') || box.className) return clearInterval(talk);
+        n++;
+        var text = n < lines.length ? lines[n] : slow[((n - lines.length) >> 1) % 2];
+        if (text === el.textContent) return;
+        el.style.opacity = 0;
+        setTimeout(function () { el.textContent = text; el.style.opacity = 1; }, 300);
+      }, 2600);
+      // The bar counts the files that have arrived, by size, and creeps towards the next one in between. The last bit is
+      // the app starting up.
+      var left = appParts.filter(function (p) { return p[1] > 0; }), all = left.reduce(function (s, p) { return s + p[1]; }, 0) || 1, shown = 3;
+      var tick = setInterval(function () {
+        if (!document.getElementById('loading') || box.className) return clearInterval(tick);
+        var got = {};
+        performance.getEntriesByType('resource').forEach(function (r) { got[decodeURI(r.name.split('?')[0])] = 1; });
+        left = left.filter(function (p) { return !got[new URL(p[0], location.href).href]; });
+        var wait = left.reduce(function (s, p) { return s + p[1]; }, 0), done = 90 * (1 - wait / all);
+        shown = Math.max(shown, done) + (Math.min(97, done + 0.85 * 90 * wait / all + 7) - Math.max(shown, done)) * 0.015;
+        bar.firstChild.style.transform = 'scaleX(' + (shown / 100).toFixed(3) + ')';
+        bar.setAttribute('aria-valuenow', Math.round(shown));
+      }, 200);
+    })();
+    // Says why the app can't start.
+    window.appStuck = function (why) {
+      var l = document.getElementById('loading');
+      if (!l || l.className) return;
+      l.className = 'stopped';
+      document.getElementById('stuck').hidden = false;
+      document.getElementById(why === 'old' ? 'stuck-old' : 'stuck-net').hidden = false;
+    };
+  </script>
+  <script>
+    // Usage stats: the "Grammar Power Web" stream of Grammar Power's Google Analytics property. The app sends its own
+    // events (WebAnalytics in shared/src/wasmJsMain); a learner who turned stats off in Settings sends nothing.
+    window.GA_ID = 'G-96RLQWVHDL';
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    try { if (localStorage.getItem('grammarpower.analytics') === '0') window['ga-disable-' + GA_ID] = true; } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', GA_ID, { send_page_view: false });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-96RLQWVHDL"></script>
+  <script>
+    // Compose 1.11's resource loader (fonts, pictures) copies bytes into a global wasmExports.memory, which Kotlin
+    // 2.5's loader no longer sets: the app module (the one with _start) now imports its memory instead. Point
+    // wasmExports at that memory. Remove when Compose is 1.12 or newer.
+    if (window.WebAssembly) (function () {
+      var s = WebAssembly.instantiateStreaming, i = WebAssembly.instantiate;
+      function keep(imports) {
+        return function (r) {
+          var e = (r && r.instance ? r.instance : r).exports;
+          if (e && e._start) window.wasmExports = { memory: e.memory || (imports && imports.intrinsics && imports.intrinsics.memory) };
+          return r;
+        };
+      }
+      if (s) WebAssembly.instantiateStreaming = function (src, imports) { return s.apply(this, arguments).then(keep(imports)); };
+      WebAssembly.instantiate = function (src, imports) { return i.apply(this, arguments).then(keep(imports)); };
+    })();
+  </script>
+  <script>
+    (function () {
+      if (!appGc) return appStuck('old');
+      // A part of the app that didn't download, or WebAssembly this browser can't read. Other scripts' errors don't count.
+      function failed(e) {
+        var x = e && (e.reason || e.error), W = WebAssembly;
+        if (x instanceof W.CompileError || x instanceof W.LinkError) appStuck('old');
+        else if (e.type === 'unhandledrejection' && x instanceof TypeError) appStuck('net');
+      }
+      window.addEventListener('unhandledrejection', failed);
+      window.addEventListener('error', failed);
+      var b = document.createElement('script');
+      b.src = 'grammarpower.js';
+      b.fetchPriority = 'high'; // it starts the rest
+      b.onerror = function () { appStuck('net'); };
+      document.body.appendChild(b);
+    })();
+  </script>
+</body>
+</html>

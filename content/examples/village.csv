@@ -1,0 +1,402 @@
+topic,theme,kind,ref,en,hinglish,hi,mr,gu
+nouns-pronouns,village,example,2,Ramesh ploughs the field. He sows wheat in November.,Ramesh khet jotta hai. Woh November mein gehun bota hai.,रमेश खेत जोतता है। वह नवंबर में गेहूं बोता है।,रमेश शेत नांगरतो. तो नोव्हेंबरमध्ये गहू पेरतो.,રમેશ ખેતર ખેડે છે. એ નવેમ્બરમાં ઘઉં વાવે છે.
+nouns-pronouns,village,example,3,The sarpanch called Sita and me to the panchayat office.,Sarpanch ne Sita aur mujhe panchayat office bulaya.,सरपंच ने सीता और मुझे पंचायत ऑफिस बुलाया।,सरपंचांनी सीता आणि मला पंचायत ऑफिसला बोलावले.,સરપંચે સીતા અને મને પંચાયત ઓફિસ બોલાવ્યા.
+nouns-pronouns,village,example,5,"This buffalo is ours, and the brown one is theirs.","Yeh bhains hamari hai, aur bhoori wali unki hai.","यह भैंस हमारी है, और भूरी वाली उनकी है।",ही म्हैस आमची आहे आणि तपकिरी त्यांची आहे.,આ ભેંસ અમારી છે અને બદામી વાળી એમની છે.
+nouns-pronouns,village,example,1,Meena travels to Nashik every Diwali to meet her uncle.,Meena har Diwali par apne chacha se milne Nashik jaati hai.,मीना हर दिवाली पर अपने चाचा से मिलने नाशिक जाती है।,मीना दर दिवाळीला काकांना भेटायला नाशिकला जाते.,મીના દર દિવાળીએ પોતાના કાકાને મળવા નાશિક જાય છે.
+nouns-pronouns,village,pattern,4,They called us to the village fair.,,,,
+nouns-pronouns,village,pattern,6,Our tractor is new.,,,,
+nouns-pronouns,village,pattern,7,That bullock cart is ours.,,,,
+articles,village,example,1,"Ramu is a farmer, and his wife is a teacher.","Ramu ek kisan hai, aur uski patni teacher hai.","रामू एक किसान है, और उसकी पत्नी टीचर है।",रामू शेतकरी आहे आणि त्याची बायको शिक्षिका आहे.,રામુ ખેડૂત છે અને એની પત્ની શિક્ષિકા છે.
+articles,village,example,2,We saw an owl on the old neem tree.,Humne purane neem ke ped par ek ullu dekha.,हमने पुराने नीम के पेड़ पर एक उल्लू देखा।,आम्ही जुन्या कडुनिंबाच्या झाडावर एक घुबड पाहिले.,અમે જૂના લીમડાના ઝાડ પર એક ઘુવડ જોયું.
+articles,village,example,5,"The moon is bright tonight, so we will sit outside.","Aaj raat chaand roshan hai, isliye hum bahar baithenge.","आज रात चाँद रोशन है, इसलिए हम बाहर बैठेंगे।","आज रात्री चंद्र तेजस्वी आहे, म्हणून आपण बाहेर बसू.","આજ રાતે ચંદ્ર ચમકે છે, એટલે અમે બહાર બેસીશું."
+articles,village,example,7,Ramu went from Bihar to Punjab for the wheat harvest.,Ramu gehun ki katai ke liye Bihar se Punjab gaya.,रामू गेहूँ की कटाई के लिए बिहार से पंजाब गया।,रामू गव्हाच्या कापणीसाठी बिहारहून पंजाबला गेला.,રામુ ઘઉંની લણણી માટે બિહારથી પંજાબ ગયો.
+articles,village,pattern,3,Gopal bought a buffalo at the mandi.,,,,
+articles,village,pattern,4,Sunita ate an orange under the mango tree.,,,,
+articles,village,pattern,6,We have a cow and a calf. The calf is white.,,,,
+be-verbs,village,example,1,"I am a farmer, and my sons are at school.","Main kisan hoon, aur mere bete school mein hain.","मैं किसान हूँ, और मेरे बेटे स्कूल में हैं।",मी शेतकरी आहे आणि माझे मुलगे शाळेत आहेत.,હું ખેડૂત છું અને મારા દીકરા શાળામાં છે.
+be-verbs,village,example,2,The fields are green after the first rain.,Pehli baarish ke baad khet hare hain.,पहली बारिश के बाद खेत हरे हैं।,पहिल्या पावसानंतर शेते हिरवी आहेत.,પહેલા વરસાદ પછી ખેતરો લીલા છે.
+be-verbs,village,example,4,"The well was dry last summer, but it is full now.","Pichhli garmi mein kuan sookha tha, lekin ab bhara hai.","पिछली गर्मी में कुआँ सूखा था, लेकिन अब भरा है।","गेल्या उन्हाळ्यात विहीर कोरडी होती, पण आता भरलेली आहे.","ગયા ઉનાળામાં કૂવો સુકાયેલો હતો, પણ હવે ભરેલો છે."
+be-verbs,village,example,6,Is your father at the mandi today?,Kya aapke pitaji aaj mandi mein hain?,क्या आपके पिताजी आज मंडी में हैं?,तुमचे वडील आज मंडीत आहेत का?,શું તમારા પિતાજી આજે મંડીમાં છે?
+be-verbs,village,pattern,3,The tractor is in the field.,,,,
+be-verbs,village,pattern,5,The farmers were at the panchayat yesterday.,,,,
+be-verbs,village,pattern,7,Are your cows in the shed?,,,,
+there-is-are,village,example,1,There is a temple under the old banyan tree.,Purane bargad ke ped ke neeche ek mandir hai.,पुराने बरगद के पेड़ के नीचे एक मंदिर है।,जुन्या वडाच्या झाडाखाली एक मंदिर आहे.,જૂના વડના ઝાડ નીચે એક મંદિર છે.
+there-is-are,village,example,7,"Last week there was a bullock race, and there were many visitors.","Pichhle hafte bailon ki daud hui thi, aur wahan bahut saare darshak the.","पिछले हफ़्ते बैलों की दौड़ हुई थी, और वहाँ बहुत सारे दर्शक थे।",गेल्या आठवड्यात बैलांची शर्यत झाली आणि तिथे खूप प्रेक्षक होते.,ગયા અઠવાડિયે બળદની દોડ હતી અને ત્યાં ઘણા દર્શકો હતા.
+there-is-are,village,example,2,There is a lot of water in the canal after the monsoon.,Monsoon ke baad nahar mein bahut paani hai.,मॉनसून के बाद नहर में बहुत पानी है।,पावसाळ्यानंतर कालव्यात खूप पाणी असते.,ચોમાસા પછી નહેરમાં ઘણું પાણી હોય છે.
+there-is-are,village,example,5,Are there any tractors in your village?,Kya aapke gaon mein koi tractor hai?,क्या आपके गाँव में कोई ट्रैक्टर है?,तुमच्या गावात काही ट्रॅक्टर आहेत का?,શું તમારા ગામમાં કોઈ ટ્રેક્ટર છે?
+there-is-are,village,pattern,3,There's a pond behind the temple.,,,,
+there-is-are,village,pattern,4,There are five buffaloes in our shed.,,,,
+there-is-are,village,pattern,6,Is there a bus stop near the mandi?,,,,
+has-have,village,example,1,Our family has two buffaloes and a small field.,Hamare parivar ke paas do bhains aur ek chhota khet hai.,हमारे परिवार के पास दो भैंसें और एक छोटा खेत है।,आमच्या कुटुंबाकडे दोन म्हशी आणि एक छोटे शेत आहे.,અમારા પરિવાર પાસે બે ભેંસ અને એક નાનું ખેતર છે.
+has-have,village,example,4,"When I was young, my grandfather had a pair of strong bullocks.","Jab main chhota tha, mere dada ke paas mazboot bailon ki ek jodi thi.","जब मैं छोटा था, मेरे दादा के पास मज़बूत बैलों की एक जोड़ी थी।",मी लहान असताना माझ्या आजोबांकडे मजबूत बैलांची एक जोडी होती.,હું નાનો હતો ત્યારે મારા દાદા પાસે મજબૂત બળદની એક જોડી હતી.
+has-have,village,example,2,The panchayat has a new hall near the school.,Panchayat ke paas school ke nazdeek ek naya hall hai.,पंचायत के पास स्कूल के नज़दीक एक नया हॉल है।,पंचायतीकडे शाळेजवळ एक नवीन हॉल आहे.,પંચાયત પાસે શાળા નજીક એક નવો હૉલ છે.
+has-have,village,example,5,Do you have enough seeds for this season?,Kya aapke paas is mausam ke liye kaafi beej hain?,क्या आपके पास इस मौसम के लिए काफी बीज हैं?,तुमच्याकडे या हंगामासाठी पुरेसे बियाणे आहे का?,શું તમારી પાસે આ સીઝન માટે પૂરતા બીજ છે?
+has-have,village,pattern,3,Gopal has a new tractor.,,,,
+has-have,village,pattern,6,Does your village have a school?,,,,
+this-that,village,example,1,"This mango is sweet, but that one is sour.","Yeh aam meetha hai, lekin woh wala khatta hai.","यह आम मीठा है, लेकिन वह वाला खट्टा है।","हा आंबा गोड आहे, पण तो आंबट आहे.","આ કેરી મીઠી છે, પણ પેલી ખાટી છે."
+this-that,village,example,4,"These seeds are for wheat, and those are for rice.","Yeh beej gehun ke hain, aur woh chawal ke hain.","ये बीज गेहूं के हैं, और वे चावल के हैं।",हे बी गव्हाचे आहे आणि ते तांदळाचे आहे.,આ બીજ ઘઉંના છે અને પેલા ચોખાના છે.
+this-that,village,example,3,That tractor in the field is Gopal's.,Khet mein woh tractor Gopal ka hai.,खेत में वह ट्रैक्टर गोपाल का है।,शेतातला तो ट्रॅक्टर गोपालचा आहे.,ખેતરમાં પેલું ટ્રેક્ટર ગોપાલનું છે.
+this-that,village,example,2,Those cows near the river belong to my uncle.,Nadi ke paas woh gaayein mere chacha ki hain.,नदी के पास वे गायें मेरे चाचा की हैं।,नदीजवळच्या त्या गायी माझ्या काकांच्या आहेत.,નદી પાસેની પેલી ગાયો મારા કાકાની છે.
+this-that,village,pattern,5,That cow is very gentle.,,,,
+this-that,village,pattern,6,Those farmers are my uncles.,,,,
+possessive-s,village,example,1,This is my grandfather's field near the river.,Yeh nadi ke paas mere dada ka khet hai.,यह नदी के पास मेरे दादा का खेत है।,हे नदीजवळ माझ्या आजोबांचे शेत आहे.,આ નદી પાસે મારા દાદાનું ખેતર છે.
+possessive-s,village,example,3,The farmers' meeting is at the panchayat office.,Kisanon ki meeting panchayat office mein hai.,किसानों की मीटिंग पंचायत ऑफिस में है।,शेतकऱ्यांची बैठक पंचायत ऑफिसमध्ये आहे.,ખેડૂતોની મીટિંગ પંચાયત ઓફિસમાં છે.
+possessive-s,village,example,7,"Whose buffalo is this? Gopal's here, so ask him.","Yeh bhains kiski hai? Gopal yahin hai, usse pooch lo.","यह भैंस किसकी है? गोपाल यहीं है, उससे पूछ लो।","ही म्हैस कोणाची आहे? गोपाळ इथेच आहे, त्याला विचार.","આ ભેંસ કોની છે? ગોપાલ અહીં જ છે, એને પૂછી લો."
+possessive-s,village,example,5,We sat at the back of the bullock cart.,Hum bailgadi ke peeche baithe.,हम बैलगाड़ी के पीछे बैठे।,आम्ही बैलगाडीच्या मागे बसलो.,અમે બળદગાડાની પાછળ બેઠા.
+possessive-s,village,pattern,2,My uncle's tractor is in the shed.,,,,
+possessive-s,village,pattern,4,The farmers' team won the kabaddi match.,,,,
+possessive-s,village,pattern,6,The pond is at the end of the road.,,,,
+singular-plural,village,example,1,"Farmers grow tomatoes, potatoes and mangoes in this village.","Is gaon mein kisan tamatar, aloo aur aam ugaate hain.","इस गाँव में किसान टमाटर, आलू और आम उगाते हैं।","या गावात शेतकरी टोमॅटो, बटाटे आणि आंबे पिकवतात.","આ ગામમાં ખેડૂતો ટામેટાં, બટાકા અને કેરી ઉગાડે છે."
+singular-plural,village,example,2,The calves drink milk from their mothers every morning.,Bachde roz subah apni maaon ka doodh peete hain.,बछड़े रोज़ सुबह अपनी माँओं का दूध पीते हैं।,वासरे रोज सकाळी आपल्या आईचे दूध पितात.,વાછરડાં રોજ સવારે પોતાની માનું દૂધ પીવે છે.
+singular-plural,village,example,4,"The wheat is ripe, and the news from the mandi is good.","Gehun pak gaya hai, aur mandi ki khabar achhi hai.","गेहूं पक गया है, और मंडी की खबर अच्छी है।",गहू पिकला आहे आणि मंडीतील बातमी चांगली आहे.,ઘઉં પાકી ગયા છે અને મંડીના સમાચાર સારા છે.
+singular-plural,village,example,3,One of my cousins keeps sheep on the hill.,Mere ek cousin pahaadi par bhedein paalte hain.,मेरे एक कज़िन पहाड़ी पर भेड़ें पालते हैं।,माझा एक चुलतभाऊ टेकडीवर मेंढ्या पाळतो.,મારો એક કઝિન ટેકરી પર ઘેટાં પાળે છે.
+singular-plural,village,pattern,5,Two bullocks pull the cart.,,,,
+singular-plural,village,pattern,6,The milk was fresh this morning.,,,,
+singular-plural,village,pattern,7,One of the farmers lives near the canal.,,,,
+some-any-much-many,village,example,2,"We have some wheat, but we don't have any sugar.","Hamare paas thoda gehun hai, lekin cheeni bilkul nahi hai.","हमारे पास थोड़ा गेहूं है, लेकिन चीनी बिल्कुल नहीं है।","आमच्याकडे थोडा गहू आहे, पण साखर अजिबात नाही.","અમારી પાસે થોડા ઘઉં છે, પણ ખાંડ બિલકુલ નથી."
+some-any-much-many,village,example,5,How many cows does your uncle keep?,Aapke chacha kitni gaayein paalte hain?,आपके चाचा कितनी गायें पालते हैं?,तुमचे काका किती गायी पाळतात?,તમારા કાકા કેટલી ગાયો પાળે છે?
+some-any-much-many,village,example,4,There isn't much water in the well this summer.,Is garmi mein kuan mein zyada paani nahi hai.,इस गर्मी में कुएँ में ज़्यादा पानी नहीं है।,या उन्हाळ्यात विहिरीत फार पाणी नाही.,આ ઉનાળામાં કૂવામાં વધારે પાણી નથી.
+some-any-much-many,village,example,1,Would you like some buttermilk after working in the field?,Khet mein kaam karne ke baad kya aap thodi chhaachh lenge?,खेत में काम करने के बाद क्या आप थोड़ी छाछ लेंगे?,शेतात काम केल्यानंतर तुम्ही थोडे ताक घ्याल का?,ખેતરમાં કામ કર્યા પછી તમે થોડી છાશ લેશો?
+some-any-much-many,village,pattern,3,"We don't have any seeds, but we have some fertiliser.",,,,
+some-any-much-many,village,pattern,6,How many bags of wheat did you sell?,,,,
+some-any-much-many,village,pattern,7,We have a little water left in the tank.,,,,
+prepositions-place,village,example,1,The buffalo is standing in the pond.,Bhains talab mein khadi hai.,भैंस तालाब में खड़ी है।,म्हैस तलावात उभी आहे.,ભેંસ તળાવમાં ઊભી છે.
+prepositions-place,village,example,,The sickle is hanging on the wall of the shed.,Darati shed ki deewar par taangi hui hai.,दरांती शेड की दीवार पर टँगी हुई है।,विळा गोठ्याच्या भिंतीवर टांगलेला आहे.,દાતરડું શેડની દીવાલ પર લટકે છે.
+prepositions-place,village,example,2,The villagers meet at the temple every evening.,Gaonwale roz shaam ko mandir par milte hain.,गाँव वाले रोज़ शाम को मंदिर पर मिलते हैं।,गावकरी रोज संध्याकाळी मंदिरात भेटतात.,ગામલોકો રોજ સાંજે મંદિરે મળે છે.
+prepositions-place,village,example,4,Our field is between the river and the road.,Hamara khet nadi aur sadak ke beech mein hai.,हमारा खेत नदी और सड़क के बीच में है।,आमचे शेत नदी आणि रस्त्याच्या मध्ये आहे.,અમારું ખેતર નદી અને રસ્તાની વચ્ચે છે.
+prepositions-place,village,pattern,3,Gopal is at the gate of the field.,,,,
+prepositions-place,village,pattern,5,The school is between the temple and the pond.,,,,
+prepositions-time,village,example,1,The village fair begins at 10 a.m. on 14 January.,Gaon ka mela 14 January ko subah 10 baje shuru hota hai.,गाँव का मेला 14 जनवरी को सुबह 10 बजे शुरू होता है।,गावची जत्रा १४ जानेवारीला सकाळी १० वाजता सुरू होते.,ગામનો મેળો 14 જાન્યુઆરીએ સવારે 10 વાગ્યે શરૂ થાય છે.
+prepositions-time,village,example,2,"Farmers sow rice in June, after the monsoon begins.",Monsoon shuru hone ke baad kisan June mein dhaan bote hain.,मॉनसून शुरू होने के बाद किसान जून में धान बोते हैं।,पावसाळा सुरू झाल्यावर शेतकरी जूनमध्ये भात पेरतात.,ચોમાસું શરૂ થયા પછી ખેડૂતો જૂનમાં ડાંગર વાવે છે.
+prepositions-time,village,example,4,We have lived in this village since 2015.,Hum 2015 se is gaon mein rah rahe hain.,हम 2015 से इस गाँव में रह रहे हैं।,आम्ही २०१५ पासून या गावात राहत आहोत.,અમે 2015થી આ ગામમાં રહીએ છીએ.
+prepositions-time,village,example,6,Please bring the wheat to the mandi by Friday.,Kripya gehun shukrawar tak mandi le aaiye.,कृपया गेहूं शुक्रवार तक मंडी ले आइए।,कृपया गहू शुक्रवारपर्यंत मंडीत आणा.,કૃપા કરીને ઘઉં શુક્રવાર સુધીમાં મંડીમાં લાવો.
+prepositions-time,village,pattern,3,The panchayat meets at 5 o'clock on Sunday.,,,,
+prepositions-time,village,pattern,5,My father has grown wheat for twenty years.,,,,
+prepositions-time,village,pattern,7,Please pay the water bill by the end of the month.,,,,
+present-simple,village,example,,Farmers wake up early and go to the fields every day.,Kisan roz jaldi uthte hain aur khet jaate hain.,किसान रोज़ जल्दी उठते हैं और खेत जाते हैं।,शेतकरी रोज लवकर उठतात आणि शेतात जातात.,ખેડૂતો રોજ વહેલા ઉઠે છે અને ખેતરે જાય છે.
+present-simple,village,example,2,My father milks the cows at five every morning.,Mere pitaji roz subah paanch baje gaayon ka doodh nikaalte hain.,मेरे पिताजी रोज़ सुबह पाँच बजे गायों का दूध निकालते हैं।,माझे वडील रोज सकाळी पाच वाजता गायींचे दूध काढतात.,મારા પિતાજી રોજ સવારે પાંચ વાગ્યે ગાયોનું દૂધ દોહે છે.
+present-simple,village,example,1,"The sun rises in the east, and the farmers start work.","Suraj poorv mein nikalta hai, aur kisan kaam shuru karte hain.","सूरज पूर्व में निकलता है, और किसान काम शुरू करते हैं।",सूर्य पूर्वेला उगवतो आणि शेतकरी कामाला सुरुवात करतात.,સૂરજ પૂર્વમાં ઊગે છે અને ખેડૂતો કામ શરૂ કરે છે.
+present-simple,village,example,5,My uncle doesn't use a tractor on small fields.,Mere chacha chhote kheton mein tractor istemaal nahi karte.,मेरे चाचा छोटे खेतों में ट्रैक्टर इस्तेमाल नहीं करते।,माझे काका लहान शेतांमध्ये ट्रॅक्टर वापरत नाहीत.,મારા કાકા નાના ખેતરોમાં ટ્રેક્ટર વાપરતા નથી.
+present-simple,village,pattern,3,We sell milk to the dairy every morning.,,,,
+present-simple,village,pattern,4,Ramu goes to the field at dawn.,,,,
+present-simple,village,pattern,6,Does Ramu go to the mandi on Mondays?,,,,
+present-continuous,village,example,1,Look! The farmers are cutting wheat in the field.,Dekho! Kisan khet mein gehun kaat rahe hain.,देखो! किसान खेत में गेहूं काट रहे हैं।,बघा! शेतकरी शेतात गहू कापत आहेत.,જુઓ! ખેડૂતો ખેતરમાં ઘઉં કાપી રહ્યા છે.
+present-continuous,village,example,3,"It is raining, so the children are playing in the mud.","Baarish ho rahi hai, isliye bachche keechad mein khel rahe hain.","बारिश हो रही है, इसलिए बच्चे कीचड़ में खेल रहे हैं।","पाऊस पडत आहे, म्हणून मुले चिखलात खेळत आहेत.","વરસાદ પડી રહ્યો છે, એટલે બાળકો કાદવમાં રમી રહ્યા છે."
+present-continuous,village,example,2,I am staying with my uncle in the village this week.,Main is hafte gaon mein apne chacha ke saath rah raha hoon.,मैं इस हफ़्ते गाँव में अपने चाचा के साथ रह रहा हूँ।,मी या आठवड्यात गावात माझ्या काकांकडे राहत आहे.,હું આ અઠવાડિયે ગામમાં મારા કાકા સાથે રહું છું.
+present-continuous,village,example,5,Why are the children running towards the pond?,Bachche talab ki taraf kyun daud rahe hain?,बच्चे तालाब की तरफ़ क्यों दौड़ रहे हैं?,मुले तलावाकडे का धावत आहेत?,બાળકો તળાવ તરફ કેમ દોડી રહ્યા છે?
+present-continuous,village,pattern,4,The women are carrying water from the well.,,,,
+present-continuous,village,pattern,6,Is the farmer ploughing the field now?,,,,
+imperatives,village,example,1,Water the plants early in the morning.,Subah jaldi paudhon ko paani do.,सुबह जल्दी पौधों को पानी दो।,सकाळी लवकर झाडांना पाणी द्या.,સવારે વહેલા છોડને પાણી આપો.
+imperatives,village,example,3,Don't let the cattle go near the road.,Maweshiyon ko sadak ke paas mat jaane do.,मवेशियों को सड़क के पास मत जाने दो।,गुरांना रस्त्याजवळ जाऊ देऊ नका.,ઢોરને રસ્તા પાસે જવા દેશો નહીં.
+imperatives,village,example,5,Please close the gate of the field.,Kripya khet ka gate band kar do.,कृपया खेत का गेट बंद कर दो।,कृपया शेताचे गेट बंद करा.,કૃપા કરીને ખેતરનો ગેટ બંધ કરો.
+imperatives,village,example,6,Let's go to the village fair on Sunday.,Chalo ravivaar ko gaon ke mele mein chalte hain.,चलो रविवार को गाँव के मेले में चलते हैं।,चला रविवारी गावच्या जत्रेला जाऊया.,ચાલો રવિવારે ગામના મેળામાં જઈએ.
+imperatives,village,pattern,2,Fill the bucket at the well.,,,,
+imperatives,village,pattern,4,Please don't pick the green mangoes.,,,,
+imperatives,village,pattern,7,Let's not cut the tree near the pond.,,,,
+past-simple,village,example,1,Gopal sold two quintals of wheat at the mandi yesterday.,Gopal ne kal mandi mein do quintal gehun becha.,गोपाल ने कल मंडी में दो क्विंटल गेहूं बेचा।,गोपालने काल मंडीत दोन क्विंटल गहू विकला.,ગોપાલે ગઈકાલે મંડીમાં બે ક્વિન્ટલ ઘઉં વેચ્યા.
+past-simple,village,example,2,We watched the bullock race at the fair last year.,Humne pichhle saal mele mein bailon ki daud dekhi.,हमने पिछले साल मेले में बैलों की दौड़ देखी।,आम्ही गेल्या वर्षी जत्रेत बैलांची शर्यत पाहिली.,અમે ગયા વર્ષે મેળામાં બળદની દોડ જોઈ.
+past-simple,village,example,3,"The monsoon came late, so the farmers waited a long time.","Monsoon der se aaya, isliye kisanon ne bahut intezaar kiya.","मॉनसून देर से आया, इसलिए किसानों ने बहुत इंतज़ार किया।","पावसाळा उशिरा आला, म्हणून शेतकऱ्यांनी खूप वाट पाहिली.","ચોમાસું મોડું આવ્યું, એટલે ખેડૂતોએ ઘણી રાહ જોઈ."
+past-simple,village,example,5,Did the cows eat all the grass yesterday?,Kya gaayon ne kal saara ghaas kha liya?,क्या गायों ने कल सारा घास खा लिया?,गायींनी काल सगळे गवत खाल्ले का?,શું ગાયોએ ગઈકાલે બધું ઘાસ ખાઈ લીધું?
+past-simple,village,pattern,4,My father ploughed the field two days ago.,,,,
+past-simple,village,pattern,6,Did you go to the mandi on Monday?,,,,
+past-continuous,village,example,1,"At 6 this morning, my mother was milking the cow.",Aaj subah 6 baje meri maa gaay ka doodh nikaal rahi thi.,आज सुबह 6 बजे मेरी माँ गाय का दूध निकाल रही थी।,आज सकाळी ६ वाजता माझी आई गायीचे दूध काढत होती.,આજે સવારે 6 વાગ્યે મારી મા ગાયનું દૂધ દોહતી હતી.
+past-continuous,village,example,6,"While Ramu was cutting wheat, his wife was feeding the cows.","Jab Ramu gehun kaat raha tha, tab uski patni gaayon ko chara de rahi thi.","जब रामू गेहूँ काट रहा था, तब उसकी पत्नी गायों को चारा दे रही थी।",रामू गहू कापत होता तेव्हा त्याची पत्नी गायींना चारा घालत होती.,રામુ ઘઉં કાપતો હતો ત્યારે તેની પત્ની ગાયોને ચારો નાખતી હતી.
+past-continuous,village,example,5,I was walking to the field when I saw a peacock.,Main khet ja raha tha jab maine ek mor dekha.,मैं खेत जा रहा था जब मैंने एक मोर देखा।,मी शेतात जात होतो तेव्हा मला एक मोर दिसला.,હું ખેતરે જતો હતો ત્યારે મેં એક મોર જોયો.
+past-continuous,village,example,2,The children were playing near the pond at sunset.,Suraj dhalte samay bachche talab ke paas khel rahe the.,सूरज ढलते समय बच्चे तालाब के पास खेल रहे थे।,सूर्यास्ताच्या वेळी मुले तलावाजवळ खेळत होती.,સૂર્યાસ્ત વખતે બાળકો તળાવ પાસે રમતા હતા.
+past-continuous,village,pattern,3,"At 5 this morning, Sunita was feeding the hens.",,,,
+past-continuous,village,pattern,4,The boys were swimming in the river at noon.,,,,
+past-continuous,village,pattern,7,Ramu was ploughing the field when the tractor stopped.,,,,
+future-simple,village,example,1,I will help you carry the wheat to the mandi.,Main gehun mandi le jaane mein aapki madad karunga.,मैं गेहूं मंडी ले जाने में आपकी मदद करूँगा।,मी गहू मंडीत नेण्यासाठी तुम्हाला मदत करीन.,હું ઘઉં મંડીમાં લઈ જવામાં તમને મદદ કરીશ.
+future-simple,village,example,2,"I think it will rain tonight, so I'll cover the hay.","Mujhe lagta hai aaj raat baarish hogi, isliye main bhoosa dhak doonga.","मुझे लगता है आज रात बारिश होगी, इसलिए मैं भूसा ढक दूँगा।","मला वाटते आज रात्री पाऊस पडेल, म्हणून मी गवत झाकून ठेवीन.","મને લાગે છે આજ રાતે વરસાદ પડશે, એટલે હું ઘાસ ઢાંકી દઈશ."
+future-simple,village,example,5,My brother is going to buy a new tractor next month.,Mera bhai agle mahine naya tractor kharidne wala hai.,मेरा भाई अगले महीने नया ट्रैक्टर खरीदने वाला है।,माझा भाऊ पुढच्या महिन्यात नवीन ट्रॅक्टर घेणार आहे.,મારો ભાઈ આવતા મહિને નવું ટ્રેક્ટર ખરીદવાનો છે.
+future-simple,village,example,4,I won't sell my wheat today. Will you buy it tomorrow?,Main aaj apna gehun nahi bechunga. Kya tum use kal khareedoge?,मैं आज अपना गेहूँ नहीं बेचूँगा। क्या तुम उसे कल खरीदोगे?,मी आज माझा गहू विकणार नाही. तू तो उद्या विकत घेशील का?,હું આજે મારા ઘઉં નહીં વેચું. શું તું કાલે એ ખરીદીશ?
+future-simple,village,pattern,3,"Don't worry, I will call the doctor for your cow.",,,,
+future-simple,village,pattern,6,Meena is going to sell her vegetables at the mandi.,,,,
+questions,village,example,1,Is the well water safe to drink?,Kya kuein ka paani peene ke liye surakshit hai?,क्या कुएँ का पानी पीने के लिए सुरक्षित है?,विहिरीचे पाणी पिण्यासाठी सुरक्षित आहे का?,શું કૂવાનું પાણી પીવા માટે સુરક્ષિત છે?
+questions,village,example,3,Do you grow cotton in your field?,Kya aap apne khet mein kapaas ugaate hain?,क्या आप अपने खेत में कपास उगाते हैं?,तुम्ही तुमच्या शेतात कापूस पिकवता का?,શું તમે તમારા ખેતરમાં કપાસ ઉગાડો છો?
+questions,village,example,5,Where does your uncle sell his vegetables?,Aapke chacha apni sabziyan kahan bechte hain?,आपके चाचा अपनी सब्ज़ियाँ कहाँ बेचते हैं?,तुमचे काका त्यांच्या भाज्या कुठे विकतात?,તમારા કાકા પોતાના શાકભાજી ક્યાં વેચે છે?
+questions,village,example,7,Who sold you this buffalo? What happened to the old one?,Tumhein yeh bhains kisne bechi? Purani wali ko kya hua?,तुम्हें यह भैंस किसने बेची? पुरानी वाली को क्या हुआ?,तुला ही म्हैस कोणी विकली? जुन्या म्हशीला काय झाले?,તને આ ભેંસ કોણે વેચી? જૂની ભેંસને શું થયું?
+questions,village,pattern,2,Will the monsoon arrive early this year?,,,,
+questions,village,pattern,4,Did the farmers meet the sarpanch?,,,,
+questions,village,pattern,6,What does your father grow?,,,,
+negatives,village,example,5,The well isn't far from our house.,Kuan hamare ghar se door nahi hai.,कुआँ हमारे घर से दूर नहीं है।,विहीर आमच्या घरापासून लांब नाही.,કૂવો અમારા ઘરથી દૂર નથી.
+negatives,village,example,2,My father doesn't sell milk to the big dairy.,Mere pitaji bade dairy ko doodh nahi bechte.,मेरे पिताजी बड़ी डेयरी को दूध नहीं बेचते।,माझे वडील मोठ्या डेअरीला दूध विकत नाहीत.,મારા પિતાજી મોટી ડેરીને દૂધ વેચતા નથી.
+negatives,village,example,6,"My grandfather never uses a tractor, and he has never missed a harvest.","Mere dada kabhi tractor istemaal nahi karte, aur unhone kabhi fasal katai nahi chhodi.","मेरे दादा कभी ट्रैक्टर इस्तेमाल नहीं करते, और उन्होंने कभी फ़सल की कटाई नहीं छोड़ी।",माझे आजोबा कधीच ट्रॅक्टर वापरत नाहीत आणि त्यांनी कधीही कापणी चुकवली नाही.,મારા દાદા ક્યારેય ટ્રેક્ટર વાપરતા નથી અને તેમણે ક્યારેય લણણી ચૂકી નથી.
+negatives,village,example,1,We can't cross the river when the water is high.,"Jab paani ooncha hota hai, hum nadi paar nahi kar sakte.","जब पानी ऊँचा होता है, हम नदी पार नहीं कर सकते।",पाणी जास्त असताना आम्ही नदी ओलांडू शकत नाही.,પાણી ઊંચું હોય ત્યારે અમે નદી પાર કરી શકતા નથી.
+negatives,village,pattern,3,The tractor wasn't in the shed this morning.,,,,
+negatives,village,pattern,4,Ramu didn't take his cows to the pond today.,,,,
+comparatives,village,example,5,This field is bigger than that one.,Yeh khet us khet se bada hai.,यह खेत उस खेत से बड़ा है।,हे शेत त्या शेतापेक्षा मोठे आहे.,આ ખેતર પેલા ખેતર કરતાં મોટું છે.
+comparatives,village,example,1,The mango from our tree is sweeter than the market one.,Hamare ped ka aam bazaar ke aam se zyada meetha hai.,हमारे पेड़ का आम बाज़ार के आम से ज़्यादा मीठा है।,आमच्या झाडाचा आंबा बाजारातल्या आंब्यापेक्षा गोड आहे.,અમારા ઝાડની કેરી બજારની કેરી કરતાં વધુ મીઠી છે.
+comparatives,village,example,2,Ramu is the oldest farmer in our village.,Ramu hamare gaon ka sabse bujurg kisan hai.,रामू हमारे गाँव का सबसे बुज़ुर्ग किसान है।,रामू आमच्या गावातील सर्वात वयस्कर शेतकरी आहे.,રામુ અમારા ગામનો સૌથી વૃદ્ધ ખેડૂત છે.
+comparatives,village,example,6,Our well is as deep as the one near the temple.,Hamara kuan mandir ke paas wale kuein jitna gehra hai.,हमारा कुआँ मंदिर के पास वाले कुएँ जितना गहरा है।,आमची विहीर मंदिराजवळच्या विहिरीइतकी खोल आहे.,અમારો કૂવો મંદિર પાસેના કૂવા જેટલો ઊંડો છે.
+comparatives,village,pattern,3,The village road is narrower than the highway.,,,,
+comparatives,village,pattern,4,That is the most beautiful field in our village.,,,,
+comparatives,village,pattern,7,My buffalo is as strong as yours.,,,,
+ed-ing-adjectives,village,example,1,The farmers are worried because the rain is late.,Kisan chintit hain kyunki baarish der se aa rahi hai.,किसान चिंतित हैं क्योंकि बारिश देर से आ रही है।,शेतकरी चिंतेत आहेत कारण पाऊस उशिरा येत आहे.,ખેડૂતો ચિંતિત છે કારણ કે વરસાદ મોડો આવી રહ્યો છે.
+ed-ing-adjectives,village,example,2,The hot afternoon in the field was very tiring.,Khet mein garam dopahar bahut thaka dene wali thi.,खेत में गर्म दोपहर बहुत थका देने वाली थी।,शेतातली गरम दुपार खूप थकवणारी होती.,ખેતરમાં ગરમ બપોર બહુ થકવી નાખનારી હતી.
+ed-ing-adjectives,village,example,6,My father feels tired after cutting wheat all day.,Din bhar gehun kaatne ke baad mere pitaji thak jaate hain.,दिन भर गेहूं काटने के बाद मेरे पिताजी थक जाते हैं।,दिवसभर गहू कापल्यानंतर माझे वडील थकतात.,આખો દિવસ ઘઉં કાપ્યા પછી મારા પિતાજી થાકી જાય છે.
+ed-ing-adjectives,village,example,5,"Our neighbour is boring when he talks about crops, so the children feel bored.","Hamare padosi fasalon ke baare mein bolte hain to bahut boring lagte hain, isliye bachche bore ho jaate hain.","हमारे पड़ोसी फ़सलों के बारे में बोलते हैं तो बहुत बोरिंग लगते हैं, इसलिए बच्चे बोर हो जाते हैं।","आमचे शेजारी पिकांबद्दल बोलतात तेव्हा कंटाळवाणे वाटतात, म्हणून मुलांना कंटाळा येतो.","અમારા પડોશી પાકો વિશે બોલે ત્યારે કંટાળાજનક લાગે છે, એટલે બાળકોને કંટાળો આવે છે."
+ed-ing-adjectives,village,pattern,3,Meena is excited about the harvest festival.,,,,
+ed-ing-adjectives,village,pattern,4,The long bus ride to the mandi was boring.,,,,
+prepositions-movement,village,example,1,The cows walk to the pond every evening.,Gaayein roz shaam ko talab tak jaati hain.,गायें रोज़ शाम को तालाब तक जाती हैं।,गायी रोज संध्याकाळी तलावाकडे जातात.,ગાયો રોજ સાંજે તળાવ સુધી જાય છે.
+prepositions-movement,village,example,2,The boys jumped into the canal to cool off.,Ladke thande hone ke liye nahar mein kood gaye.,लड़के ठंडे होने के लिए नहर में कूद गए।,मुले थंड होण्यासाठी कालव्यात उडी मारली.,છોકરાઓ ઠંડા થવા માટે નહેરમાં કૂદ્યા.
+prepositions-movement,village,example,4,We walked across the field and through the mango orchard.,Hum khet ke paar gaye aur aam ke bagh se hokar nikle.,हम खेत के पार गए और आम के बाग से होकर निकले।,आम्ही शेत ओलांडले आणि आंब्याच्या बागेतून गेलो.,અમે ખેતર પાર કર્યું અને આંબાના બગીચામાંથી પસાર થયા.
+prepositions-movement,village,example,5,"After work, the farmers walk down the hill and past the temple.",Kaam ke baad kisaan pahaadi se neeche utarte hain aur mandir ke paas se guzarte hain.,काम के बाद किसान पहाड़ी से नीचे उतरते हैं और मंदिर के पास से गुज़रते हैं।,कामानंतर शेतकरी टेकडीवरून खाली उतरतात आणि मंदिराजवळून जातात.,કામ પછી ખેડૂતો ટેકરી પરથી નીચે ઊતરે છે અને મંદિર પાસેથી પસાર થાય છે.
+prepositions-movement,village,pattern,3,The goats ran across the road.,,,,
+prepositions-movement,village,pattern,6,Please get off the tractor near the pond.,,,,
+prepositions-movement,village,pattern,7,We reached the village before dark.,,,,
+present-perfect,village,example,2,"It has rained a lot this week, so the fields are green.","Is hafte bahut baarish hui hai, isliye khet hare hain.","इस हफ़्ते बहुत बारिश हुई है, इसलिए खेत हरे हैं।","या आठवड्यात खूप पाऊस पडला आहे, म्हणून शेते हिरवी आहेत.","આ અઠવાડિયે ઘણો વરસાદ પડ્યો છે, એટલે ખેતરો લીલા છે."
+present-perfect,village,example,1,"Ramu has sold his wheat, so he is free now.","Ramu ne apna gehun bech diya hai, isliye woh ab khaali hai.","रामू ने अपना गेहूं बेच दिया है, इसलिए वह अब खाली है।","रामूने आपला गहू विकला आहे, म्हणून तो आता मोकळा आहे.","રામુએ પોતાના ઘઉં વેચી દીધા છે, એટલે એ હવે નવરો છે."
+present-perfect,village,example,7,I have lived in this village for twenty years.,Main bees saal se is gaon mein rah raha hoon.,मैं बीस साल से इस गाँव में रह रहा हूँ।,मी वीस वर्षांपासून या गावात राहतो आहे.,હું વીસ વર્ષથી આ ગામમાં રહું છું.
+present-perfect,village,example,6,Have the farmers finished sowing yet?,Kya kisanon ne abhi tak buwai poori kar li hai?,क्या किसानों ने अभी तक बुवाई पूरी कर ली है?,शेतकऱ्यांनी अजून पेरणी पूर्ण केली आहे का?,શું ખેડૂતોએ હજી સુધી વાવણી પૂરી કરી છે?
+present-perfect,village,pattern,3,We have planted the rice seedlings.,,,,
+present-perfect,village,pattern,4,Meena has milked the buffalo.,,,,
+present-perfect,village,pattern,5,Has the mandi opened yet?,,,,
+present-perfect-continuous,village,example,7,"It has been raining since Monday, and the river is rising.","Somvaar se baarish ho rahi hai, aur nadi badh rahi hai.","सोमवार से बारिश हो रही है, और नदी बढ़ रही है।",सोमवारपासून पाऊस पडत आहे आणि नदी वाढत आहे.,સોમવારથી વરસાદ પડી રહ્યો છે અને નદી વધી રહી છે.
+present-perfect-continuous,village,example,1,The farmers have been waiting for rain for two months.,Kisan do mahine se baarish ka intezaar kar rahe hain.,किसान दो महीने से बारिश का इंतज़ार कर रहे हैं।,शेतकरी दोन महिन्यांपासून पावसाची वाट पाहत आहेत.,ખેડૂતો બે મહિનાથી વરસાદની રાહ જોઈ રહ્યા છે.
+present-perfect-continuous,village,example,5,How long has your uncle been farming this land?,Aapke chacha kitne samay se is zameen par kheti kar rahe hain?,आपके चाचा कितने समय से इस ज़मीन पर खेती कर रहे हैं?,तुमचे काका किती काळापासून या जमिनीत शेती करत आहेत?,તમારા કાકા કેટલા સમયથી આ જમીન પર ખેતી કરે છે?
+present-perfect-continuous,village,example,2,My father has been working in the field since dawn.,Mere pitaji subah se hi khet mein kaam kar rahe hain.,मेरे पिताजी सुबह से ही खेत में काम कर रहे हैं।,माझे वडील पहाटेपासून शेतात काम करत आहेत.,મારા પિતાજી સવારથી ખેતરમાં કામ કરી રહ્યા છે.
+present-perfect-continuous,village,pattern,3,The children have been playing in the mud.,,,,
+present-perfect-continuous,village,pattern,4,The pump has been running since morning.,,,,
+present-perfect-continuous,village,pattern,6,How long have you been living in the village?,,,,
+past-perfect,village,example,1,"When we reached the mandi, the traders had left.","Jab hum mandi pahunche, vyapari ja chuke the.","जब हम मंडी पहुँचे, व्यापारी जा चुके थे।",आम्ही मंडीत पोहोचलो तेव्हा व्यापारी निघून गेले होते.,અમે મંડીએ પહોંચ્યા ત્યારે વેપારીઓ જતા રહ્યા હતા.
+past-perfect,village,example,4,The rain had stopped before the farmers started sowing.,Kisanon ke bone se pehle baarish ruk chuki thi.,किसानों के बोने से पहले बारिश रुक चुकी थी।,शेतकऱ्यांनी पेरणी सुरू करण्यापूर्वी पाऊस थांबला होता.,ખેડૂતોએ વાવણી શરૂ કરી તે પહેલાં વરસાદ અટકી ગયો હતો.
+past-perfect,village,example,2,Ramu had cut the wheat before the clouds came.,Badal aane se pehle Ramu ne gehun kaat liya tha.,बादल आने से पहले रामू ने गेहूं काट लिया था।,ढग येण्यापूर्वी रामूने गहू कापला होता.,વાદળ આવ્યા તે પહેલાં રામુએ ઘઉં કાપી લીધા હતા.
+past-perfect,village,example,5,My grandmother had been grinding wheat for an hour when we arrived.,"Jab hum pahunche, meri dadi ek ghante se gehun pees rahi thi.","जब हम पहुँचे, मेरी दादी एक घंटे से गेहूं पीस रही थीं।",आम्ही पोहोचलो तेव्हा माझी आजी एक तासापासून गहू दळत होती.,અમે પહોંચ્યા ત્યારે મારી દાદી એક કલાકથી ઘઉં દળતી હતી.
+past-perfect,village,pattern,3,The bus had left before we reached the village.,,,,
+past-perfect,village,pattern,6,The farmers had been working since morning when the rain began.,,,,
+used-to,village,example,1,My grandfather used to plough with two bullocks.,Mere dada do bailon se hal chalaate the.,मेरे दादा दो बैलों से हल चलाते थे।,माझे आजोबा दोन बैलांनी नांगर चालवायचे.,મારા દાદા બે બળદથી હળ ચલાવતા હતા.
+used-to,village,example,5,"Every summer, my uncle would take us to the river for a swim.",Har garmi mein mere chacha hamein tairne ke liye nadi par le jaate the.,हर गर्मी में मेरे चाचा हमें तैरने के लिए नदी पर ले जाया करते थे।,दर उन्हाळ्यात माझे काका आम्हाला पोहायला नदीवर घेऊन जायचे.,દર ઉનાળામાં મારા કાકા અમને તરવા માટે નદી પર લઈ જતા હતા.
+used-to,village,example,6,I am used to waking up at four to milk the cows.,Mujhe gaayon ka doodh nikalne ke liye chaar baje uthne ki aadat hai.,मुझे गायों का दूध निकालने के लिए चार बजे उठने की आदत है।,मला गायींचे दूध काढण्यासाठी चार वाजता उठण्याची सवय आहे.,મને ગાયોનું દૂધ દોહવા માટે ચાર વાગ્યે ઊઠવાની ટેવ છે.
+used-to,village,example,3,Did you use to go to the mandi with your father?,Kya aap apne pitaji ke saath mandi jaate the?,क्या आप अपने पिताजी के साथ मंडी जाते थे?,तुम्ही तुमच्या वडिलांसोबत मंडीत जायचात का?,શું તમે તમારા પિતાજી સાથે મંડીએ જતા હતા?
+used-to,village,pattern,2,We used to walk to the mandi.,,,,
+used-to,village,pattern,4,Did your father use to walk to the field?,,,,
+modals,village,example,1,A tractor can plough a field in a few hours.,Tractor kuch hi ghanton mein khet jot sakta hai.,ट्रैक्टर कुछ ही घंटों में खेत जोत सकता है।,ट्रॅक्टर काही तासांत शेत नांगरू शकतो.,ટ્રેક્ટર થોડા જ કલાકોમાં ખેતર ખેડી શકે છે.
+modals,village,example,4,"It might rain tonight, so we should cover the hay.","Aaj raat baarish ho sakti hai, isliye hamein bhoosa dhakna chahiye.","आज रात बारिश हो सकती है, इसलिए हमें भूसा ढकना चाहिए।","आज रात्री पाऊस पडू शकतो, म्हणून आपण गवत झाकले पाहिजे.","આજ રાતે વરસાદ પડી શકે છે, એટલે આપણે ઘાસ ઢાંકવું જોઈએ."
+modals,village,example,2,You must keep the pesticide away from children.,Aapko keetnashak bachchon se door rakhna hi chahiye.,आपको कीटनाशक बच्चों से दूर रखना ही चाहिए।,तुम्ही कीटकनाशक मुलांपासून दूर ठेवलेच पाहिजे.,તમારે જંતુનાશક બાળકોથી દૂર રાખવું જ જોઈએ.
+modals,village,example,6,May I use your pump for an hour?,Kya main ek ghante ke liye aapka pump istemaal kar sakta hoon?,क्या मैं एक घंटे के लिए आपका पंप इस्तेमाल कर सकता हूँ?,मी एका तासासाठी तुमचा पंप वापरू शकतो का?,શું હું એક કલાક માટે તમારો પંપ વાપરી શકું?
+modals,village,pattern,3,Meena can drive a tractor.,,,,
+modals,village,pattern,5,My father has to milk the cows at five.,,,,
+subject-verb-agreement,village,example,1,The cow in the shed gives a lot of milk.,Gaushala wali gaay bahut doodh deti hai.,गोशाला वाली गाय बहुत दूध देती है।,गोठ्यातली गाय खूप दूध देते.,ગમાણમાંની ગાય ઘણું દૂધ આપે છે.
+subject-verb-agreement,village,example,5,Ramu and his brother grow wheat on their land.,Ramu aur uska bhai apni zameen par gehun ugaate hain.,रामू और उसका भाई अपनी ज़मीन पर गेहूं उगाते हैं।,रामू आणि त्याचा भाऊ आपल्या जमिनीत गहू पिकवतात.,રામુ અને એનો ભાઈ પોતાની જમીન પર ઘઉં ઉગાડે છે.
+subject-verb-agreement,village,example,4,The bag of seeds is near the door.,Beejon ka thaila darwaze ke paas hai.,बीजों का थैला दरवाज़े के पास है।,बियाण्यांची पिशवी दाराजवळ आहे.,બીજની થેલી દરવાજા પાસે છે.
+subject-verb-agreement,village,example,6,Everyone in the village comes to the fair.,Gaon ka har vyakti mele mein aata hai.,गाँव का हर व्यक्ति मेले में आता है।,गावातील प्रत्येक जण जत्रेला येतो.,ગામનો દરેક જણ મેળામાં આવે છે.
+subject-verb-agreement,village,pattern,2,The bullock cart is old.,,,,
+subject-verb-agreement,village,pattern,3,The farmers are at the mandi.,,,,
+subject-verb-agreement,village,pattern,7,One of my cousins lives on a farm.,,,,
+adverbs,village,example,1,The old farmer ploughs the field slowly.,Boodha kisan dheere-dheere khet jotta hai.,बूढ़ा किसान धीरे-धीरे खेत जोतता है।,म्हातारा शेतकरी हळूहळू शेत नांगरतो.,વૃદ્ધ ખેડૂત ધીમે ધીમે ખેતર ખેડે છે.
+adverbs,village,example,5,Meena always wakes up before the sun rises.,Meena hamesha suraj nikalne se pehle uthti hai.,मीना हमेशा सूरज निकलने से पहले उठती है।,मीना नेहमी सूर्य उगवण्यापूर्वी उठते.,મીના હંમેશાં સૂરજ ઊગે તે પહેલાં ઉઠે છે.
+adverbs,village,example,3,My father works hard and sleeps well after a day in the field.,Mere pitaji khoob mehnat karte hain aur khet mein din bitane ke baad achhi neend sote hain.,मेरे पिताजी खूब मेहनत करते हैं और खेत में दिन बिताने के बाद अच्छी नींद सोते हैं।,माझे वडील खूप मेहनत करतात आणि शेतात दिवस घालवल्यावर छान झोपतात.,મારા પિતાજી ખૂબ મહેનત કરે છે અને ખેતરમાં દિવસ વિતાવ્યા પછી સારી ઊંઘ લે છે.
+adverbs,village,example,4,"The fresh buttermilk tastes good, and the evening air feels cool.","Taaza chhaachh achhi lagti hai, aur shaam ki hawa thandi lagti hai.","ताज़ा छाछ अच्छी लगती है, और शाम की हवा ठंडी लगती है।",ताजे ताक छान लागते आणि संध्याकाळची हवा थंड वाटते.,તાજી છાશ સારી લાગે છે અને સાંજની હવા ઠંડી લાગે છે.
+adverbs,village,pattern,2,Gopal drives the tractor carefully.,,,,
+adverbs,village,pattern,6,Our cows usually eat grass in the morning.,,,,
+adverbs,village,pattern,7,The pond is never dry in winter.,,,,
+too-enough,village,example,1,The mango is too sour to eat.,Yeh aam khaane ke liye bahut khatta hai.,यह आम खाने के लिए बहुत खट्टा है।,हा आंबा खाण्यासाठी खूपच आंबट आहे.,આ કેરી ખાવા માટે બહુ ખાટી છે.
+too-enough,village,example,6,There are too many cows and too much mud on this road.,Is sadak par bahut zyada gaayein hain aur bahut zyada keechad hai.,इस सड़क पर बहुत ज़्यादा गायें हैं और बहुत ज़्यादा कीचड़ है।,या रस्त्यावर खूप जास्त गायी आणि खूप जास्त चिखल आहे.,આ રસ્તા પર બહુ વધારે ગાયો અને બહુ વધારે કાદવ છે.
+too-enough,village,example,2,Meena is strong enough to carry two buckets of water.,Meena do baalti paani utha sakne jitni mazboot hai.,मीना दो बाल्टी पानी उठा सकने जितनी मज़बूत है।,मीना दोन बादल्या पाणी उचलण्याइतकी बलवान आहे.,મીના બે ડોલ પાણી ઊંચકી શકે એટલી મજબૂત છે.
+too-enough,village,example,,We don't have enough water for the whole field.,Hamare paas poore khet ke liye kaafi paani nahi hai.,हमारे पास पूरे खेत के लिए काफी पानी नहीं है।,आमच्याकडे संपूर्ण शेतासाठी पुरेसे पाणी नाही.,અમારી પાસે આખા ખેતર માટે પૂરતું પાણી નથી.
+too-enough,village,pattern,3,The river is too deep to cross.,,,,
+too-enough,village,pattern,4,Our bullock is strong enough to pull the cart.,,,,
+too-enough,village,pattern,5,We have enough grass for the cattle.,,,,
+relative-clauses,village,example,1,The farmer who owns this field grows sugarcane.,"Jo kisan is khet ka malik hai, woh ganna ugata hai.","जो किसान इस खेत का मालिक है, वह गन्ना उगाता है।",या शेताचा मालक असलेला शेतकरी ऊस पिकवतो.,"જે ખેડૂત આ ખેતરનો માલિક છે, તે શેરડી ઉગાડે છે."
+relative-clauses,village,example,6,The tractor which we bought last year works very well.,"Jo tractor humne pichhle saal kharida, woh bahut achha chalta hai.","जो tractor हमने पिछले साल खरीदा, वह बहुत अच्छा चलता है।",आम्ही गेल्या वर्षी घेतलेला tractor खूप छान चालतो.,"અમે ગયા વર્ષે જે tractor ખરીદ્યું, તે બહુ સરસ ચાલે છે."
+relative-clauses,village,example,2,This is the mandi where farmers sell their wheat.,Yeh woh mandi hai jahan kisan apna gehun bechte hain.,यह वह mandi है जहाँ किसान अपना गेहूँ बेचते हैं।,ही ती mandi आहे जिथे शेतकरी आपला गहू विकतात.,આ એ mandi છે જ્યાં ખેડૂતો પોતાના ઘઉં વેચે છે.
+relative-clauses,village,example,7,"Our neighbour, whose son is a teacher, grows cotton.","Hamare padosi, jinka beta teacher hai, kapas ugate hain.","हमारे पड़ोसी, जिनका बेटा teacher है, कपास उगाते हैं।","आमचे शेजारी, ज्यांचा मुलगा teacher आहे, कापूस पिकवतात.","અમારા પાડોશી, જેમનો દીકરો teacher છે, કપાસ ઉગાડે છે."
+relative-clauses,village,pattern,3,The woman who sells milk in our village comes early.,,,,
+relative-clauses,village,pattern,4,The tractor that carries sugarcane stops at the mill.,,,,
+relative-clauses,village,pattern,5,This is the field where we grow rice.,,,,
+conjunctions,village,example,1,"The monsoon was late, but the farmers did not lose hope.","Monsoon der se aaya, lekin kisanon ne umeed nahi chhodi.","मानसून देर से आया, लेकिन किसानों ने उम्मीद नहीं छोड़ी।","मान्सून उशिरा आला, पण शेतकऱ्यांनी आशा सोडली नाही.","ચોમાસું મોડું આવ્યું, પણ ખેડૂતોએ આશા છોડી નહીં."
+conjunctions,village,example,2,Ramesh sold his crop early because the prices were falling.,Ramesh ne apni fasal jaldi bech di kyunki daam gir rahe the.,रमेश ने अपनी फसल जल्दी बेच दी क्योंकि दाम गिर रहे थे।,रमेशने आपले पीक लवकर विकले कारण भाव पडत होते.,રમેશે પોતાનો પાક વહેલો વેચી દીધો કારણ કે ભાવ ઘટી રહ્યા હતા.
+conjunctions,village,example,3,"Although the sun was hot, the women kept cutting wheat.","Dhoop tez thi, phir bhi auraten gehun kaatti rahin.","धूप तेज़ थी, फिर भी औरतें गेहूँ काटती रहीं।","ऊन कडक होते, तरीही बायका गहू कापत राहिल्या.","તડકો તેજ હતો, છતાં સ્ત્રીઓ ઘઉં કાપતી રહી."
+conjunctions,village,example,4,"Unless it rains this week, the crops will dry up.","Agar is hafte baarish nahi hui, to fasal sookh jayegi.","अगर इस हफ़्ते बारिश नहीं हुई, तो फसल सूख जाएगी।",या आठवड्यात पाऊस पडला नाही तर पीक वाळून जाईल.,"આ અઠવાડિયે વરસાદ નહીં પડે, તો પાક સુકાઈ જશે."
+conjunctions,village,pattern,5,"The well was dry, so we carried water from the river.",,,,
+conjunctions,village,pattern,6,Neither the well nor the pond has water this summer.,,,,
+future-continuous-perfect,village,example,1,"At six tomorrow morning, I will be milking the cows.",Kal subah chhah baje main gaay ka doodh nikal raha hoonga.,कल सुबह छह बजे मैं गाय का दूध निकाल रहा होऊँगा।,उद्या सकाळी सहा वाजता मी गायींचे दूध काढत असेन.,કાલે સવારે છ વાગ્યે હું ગાયોનું દૂધ દોહતો હોઈશ.
+future-continuous-perfect,village,example,3,"By October, the farmers will have harvested the paddy.",October tak kisan dhan ki katai kar chuke honge.,अक्टूबर तक किसान धान की कटाई कर चुके होंगे।,ऑक्टोबरपर्यंत शेतकऱ्यांनी भाताची कापणी केलेली असेल.,ઓક્ટોબર સુધીમાં ખેડૂતો ડાંગરની લણણી કરી ચૂક્યા હશે.
+future-continuous-perfect,village,example,5,Will you be using the pump at six? I won't be using it.,Kya tum chhah baje pump istemaal kar rahe honge? Main use nahi kar raha hounga.,क्या तुम छह बजे पंप इस्तेमाल कर रहे होगे? मैं उस समय उसे इस्तेमाल नहीं कर रहा होऊँगा।,तू सहा वाजता पंप वापरत असशील का? मी तो वापरत नसेन.,શું તું છ વાગ્યે પંપ વાપરતો હશે? હું એ વાપરતો નહીં હોઉં.
+future-continuous-perfect,village,example,,"Before the rains arrive, Dada will have covered all the grain sacks.",Baarish aane se pehle Dada anaaj ki saari boriyan dhak chuke honge.,बारिश आने से पहले दादा अनाज की सारी बोरियाँ ढक चुके होंगे।,पाऊस येण्याआधी दादांनी धान्याची सर्व पोती झाकलेली असतील.,વરસાદ આવે તે પહેલાં દાદા અનાજની બધી બોરીઓ ઢાંકી ચૂક્યા હશે.
+future-continuous-perfect,village,pattern,2,"At five tomorrow, they will be watering the fields.",,,,
+future-continuous-perfect,village,pattern,4,"By Friday, we will have sold all the tomatoes.",,,,
+active-passive,village,example,2,Wheat is grown in many villages of Punjab.,Punjab ke kai gaon mein gehun ugaya jaata hai.,पंजाब के कई गाँवों में गेहूँ उगाया जाता है।,पंजाबच्या अनेक गावांत गहू पिकवला जातो.,પંજાબનાં ઘણાં ગામોમાં ઘઉં ઉગાડવામાં આવે છે.
+active-passive,village,example,6,The new well was dug by the villagers last summer.,Naya kuan pichhli garmiyon mein gaonwalon ne khoda.,नया कुआँ पिछली गर्मियों में गाँववालों ने खोदा।,नवी विहीर गेल्या उन्हाळ्यात गावकऱ्यांनी खोदली.,નવો કૂવો ગયા ઉનાળામાં ગામલોકોએ ખોદ્યો.
+active-passive,village,example,4,The village road is being repaired this week.,Gaon ki sadak is hafte theek ki ja rahi hai.,गाँव की सड़क इस हफ़्ते ठीक की जा रही है।,गावातील रस्ता या आठवड्यात दुरुस्त केला जात आहे.,ગામનો રસ્તો આ અઠવાડિયે સુધારવામાં આવી રહ્યો છે.
+active-passive,village,example,1,The panchayat meeting will be held under the banyan tree.,Panchayat ki baithak bargad ke ped ke neeche hogi.,पंचायत की बैठक बरगद के पेड़ के नीचे होगी।,पंचायतीची बैठक वडाच्या झाडाखाली होईल.,પંચાયતની બેઠક વડના ઝાડ નીચે થશે.
+active-passive,village,pattern,3,Sugarcane is grown near our village.,,,,
+active-passive,village,pattern,5,The canal will be cleaned before the monsoon.,,,,
+active-passive,village,pattern,7,Were the seeds sold at the village shop?,,,,
+causative,village,example,1,We got our tractor repaired before the sowing season.,Humne buwai ke mausam se pehle apna tractor theek karwaya.,हमने बुवाई के मौसम से पहले अपना tractor ठीक करवाया।,आम्ही पेरणीच्या हंगामापूर्वी आमचा tractor दुरुस्त करून घेतला.,અમે વાવણીની મોસમ પહેલાં અમારું tractor રિપેર કરાવ્યું.
+causative,village,example,3,Grandfather had a new well dug near the field.,Dadaji ne khet ke paas ek naya kuan khudwaya.,दादाजी ने खेत के पास एक नया कुआँ खुदवाया।,आजोबांनी शेताजवळ नवीन विहीर खोदवून घेतली.,દાદાજીએ ખેતર પાસે એક નવો કૂવો ખોદાવ્યો.
+causative,village,example,4,Father made us carry the heavy sacks to the cart.,Pitaji ne hum se bhaari boriyan gaadi tak uthwayin.,पिताजी ने हमसे भारी बोरियाँ गाड़ी तक उठवाईं।,बाबांनी आमच्याकडून जड पोती गाडीपर्यंत उचलून घेतली.,પિતાજીએ અમારી પાસે ભારે બોરીઓ ગાડી સુધી ઉપડાવી.
+causative,village,example,6,We had the mechanic check the pump before the sowing season.,Humne buwai ke mausam se pehle mistri se pump check karwaya.,हमने बुवाई के मौसम से पहले मिस्त्री से पंप चेक करवाया।,आम्ही पेरणीच्या हंगामापूर्वी मेकॅनिककडून पंप तपासून घेतला.,અમે વાવણીની મોસમ પહેલાં મિસ્ત્રી પાસે પંપ ચેક કરાવ્યો.
+causative,village,pattern,2,We had the water pump repaired before the monsoon.,,,,
+causative,village,pattern,5,Dadi lets the children feed the calves.,,,,
+direct-indirect,village,example,1,The farmer said that he would sell the crop on Monday.,Kisan ne kaha ki woh somvaar ko fasal bechega.,किसान ने कहा कि वह सोमवार को फसल बेचेगा।,शेतकरी म्हणाला की तो सोमवारी पीक विकेल.,ખેડૂતે કહ્યું કે તે સોમવારે પાક વેચશે.
+direct-indirect,village,example,5,Meena asked me if the mandi was open on Sundays.,Meena ne mujhse poochha ki kya mandi ravivaar ko khuli rehti hai.,मीना ने मुझसे पूछा कि क्या mandi रविवार को खुली रहती है।,मीनाने मला विचारले की mandi रविवारी उघडी असते का.,મીનાએ મને પૂછ્યું કે mandi રવિવારે ખુલ્લી હોય છે કે નહીં.
+direct-indirect,village,example,4,Gopal said that he would bring his buffalo to the fair the next day.,Gopal ne kaha ki woh agle din apni bhains mele mein laayega.,गोपाल ने कहा कि वह अगले दिन अपनी भैंस मेले में लाएगा।,गोपाळ म्हणाला की तो दुसऱ्या दिवशी आपली म्हैस जत्रेत आणेल.,ગોપાલે કહ્યું કે તે બીજા દિવસે પોતાની ભેંસ મેળામાં લાવશે.
+direct-indirect,village,example,2,Grandmother said that the rain had washed away the seeds.,Dadi ne kaha ki baarish beej baha le gayi thi.,दादी ने कहा कि बारिश बीज बहा ले गई थी।,आजी म्हणाली की पावसाने बिया वाहून नेल्या होत्या.,દાદીએ કહ્યું કે વરસાદ બીજ તાણી ગયો હતો.
+direct-indirect,village,pattern,3,The farmer said that he would bring the cows the next day.,,,,
+direct-indirect,village,pattern,6,My uncle asked me whether the wells had water.,,,,
+direct-indirect,village,pattern,7,The elder told us not to waste water.,,,,
+conditionals,village,example,1,"If you water the plants daily, they grow faster.","Agar tum roz paudhon ko paani do, to woh tezi se badhte hain.","अगर तुम रोज़ पौधों को पानी दो, तो वे तेज़ी से बढ़ते हैं।",रोज झाडांना पाणी दिले तर ते लवकर वाढतात.,"જો તમે રોજ છોડને પાણી આપો, તો તે ઝડપથી વધે છે."
+conditionals,village,example,2,"If it rains tomorrow, we will not go to the field.","Agar kal baarish hui, to hum khet nahi jayenge.","अगर कल बारिश हुई, तो हम खेत नहीं जाएँगे।",उद्या पाऊस पडला तर आम्ही शेतावर जाणार नाही.,"જો કાલે વરસાદ પડશે, તો અમે ખેતરે નહીં જઈએ."
+conditionals,village,example,4,"If I had more land, I would grow mangoes.","Agar mere paas zyada zameen hoti, to main aam ugata.","अगर मेरे पास ज़्यादा ज़मीन होती, तो मैं आम उगाता।",माझ्याकडे जास्त जमीन असती तर मी आंबे पिकवले असते.,"જો મારી પાસે વધુ જમીન હોત, તો હું કેરી ઉગાડત."
+conditionals,village,example,6,"If we had sown earlier, we would have harvested more.","Agar humne pehle buwai ki hoti, to humein zyada fasal milti.","अगर हमने पहले बुवाई की होती, तो हमें ज़्यादा फसल मिलती।",आम्ही आधी पेरणी केली असती तर आम्हाला जास्त पीक मिळाले असते.,"જો અમે વહેલી વાવણી કરી હોત, તો અમને વધુ પાક મળ્યો હોત."
+conditionals,village,pattern,3,"If it rains tonight, we will plant rice tomorrow.",,,,
+conditionals,village,pattern,5,"If I had a tractor, I would plough the field in a day.",,,,
+conditionals,village,pattern,7,"If we had sold the wheat earlier, we would have got a better price.",,,,
+gerunds-infinitives,village,example,2,Grandfather enjoys sitting under the banyan tree every evening.,Dadaji ko har shaam bargad ke ped ke neeche baithna achha lagta hai.,दादाजी को हर शाम बरगद के पेड़ के नीचे बैठना अच्छा लगता है।,आजोबांना रोज संध्याकाळी वडाच्या झाडाखाली बसायला आवडते.,દાદાજીને દરરોજ સાંજે વડના ઝાડ નીચે બેસવું ગમે છે.
+gerunds-infinitives,village,example,3,The farmers decided to sell their crop at the mandi.,Kisanon ne apni fasal mandi mein bechne ka faisla kiya.,किसानों ने अपनी फसल mandi में बेचने का फ़ैसला किया।,शेतकऱ्यांनी आपले पीक mandi मध्ये विकण्याचा निर्णय घेतला.,ખેડૂતોએ પોતાનો પાક mandi માં વેચવાનો નિર્ણય કર્યો.
+gerunds-infinitives,village,example,4,Sunita is good at driving the tractor.,Sunita tractor chalane mein bahut achhi hai.,सुनीता tractor चलाने में बहुत अच्छी है।,सुनीता tractor चालवण्यात खूप हुशार आहे.,સુનિતા tractor ચલાવવામાં બહુ હોશિયાર છે.
+gerunds-infinitives,village,example,1,We avoid working in the hot sun at noon.,Hum dopahar ki tez dhoop mein kaam karne se bachte hain.,हम दोपहर की तेज़ धूप में काम करने से बचते हैं।,आम्ही दुपारच्या कडक उन्हात काम करणे टाळतो.,અમે બપોરના તેજ તડકામાં કામ કરવાનું ટાળીએ છીએ.
+gerunds-infinitives,village,pattern,5,The children enjoy playing in the mango orchard.,,,,
+gerunds-infinitives,village,pattern,6,Ramesh decided not to sell his land.,,,,
+gerunds-infinitives,village,pattern,7,Thank you for helping us in the field.,,,,
+question-tags,village,example,1,"The monsoon has arrived, hasn't it?","Monsoon aa gaya hai, hai na?","मानसून आ गया है, है ना?","मान्सून आला आहे, नाही का?","ચોમાસું આવી ગયું છે, ખરું ને?"
+question-tags,village,example,3,"Your cow gives a lot of milk, doesn't she?","Tumhari gaay bahut doodh deti hai, hai na?","तुम्हारी गाय बहुत दूध देती है, है ना?","तुमची गाय खूप दूध देते, नाही का?","તમારી ગાય બહુ દૂધ આપે છે, ખરું ને?"
+question-tags,village,example,2,"You didn't sell the buffalo, did you?","Tumne bhains nahi bechi, hai na?","तुमने भैंस नहीं बेची, है ना?",तू म्हैस विकली नाहीस ना?,"તમે ભેંસ વેચી નથી, ખરું ને?"
+question-tags,village,example,7,"Let's go to the fair on Sunday, shall we?","Chalo ravivaar ko mele mein chalte hain, theek hai na?","चलो रविवार को मेले में चलते हैं, ठीक है न?","चला रविवारी जत्रेला जाऊया, ठीक आहे ना?","ચાલો રવિવારે મેળામાં જઈએ, ખરું ને?"
+question-tags,village,pattern,4,"Ramu has sold his wheat, hasn't he?",,,,
+question-tags,village,pattern,5,"Lakshmi milks the cows every morning, doesn't she?",,,,
+question-tags,village,pattern,6,"Dada never misses the fair, does he?",,,,
+common-mistakes,village,example,1,We discussed the water problem at the panchayat meeting.,Humne panchayat ki baithak mein paani ki samasya par baat ki.,हमने पंचायत की बैठक में पानी की समस्या पर बात की।,आम्ही पंचायतीच्या बैठकीत पाण्याच्या समस्येवर चर्चा केली.,અમે પંચાયતની બેઠકમાં પાણીની સમસ્યા પર ચર્ચા કરી.
+common-mistakes,village,example,5,"My uncle owns three acres, and he wants to buy a pump.","Mere chacha ke paas teen acre zameen hai, aur woh ek pump khareedna chahte hain.","मेरे चाचा के पास तीन एकड़ ज़मीन है, और वे एक पंप खरीदना चाहते हैं।",माझ्या काकांकडे तीन एकर जमीन आहे आणि त्यांना एक पंप विकत घ्यायचा आहे.,મારા કાકા પાસે ત્રણ એકર જમીન છે અને તેઓ એક પંપ ખરીદવા માગે છે.
+common-mistakes,village,example,3,It has not rained in our village since June.,Hamare gaon mein June se baarish nahi hui hai.,हमारे गाँव में जून से बारिश नहीं हुई है।,आमच्या गावात जूनपासून पाऊस पडलेला नाही.,અમારા ગામમાં જૂનથી વરસાદ પડ્યો નથી.
+common-mistakes,village,example,6,One of my uncles grows grapes near Nashik.,Mere ek chacha Nashik ke paas angoor ugate hain.,मेरे एक चाचा नासिक के पास अंगूर उगाते हैं।,माझे एक काका नाशिकजवळ द्राक्षे पिकवतात.,મારા એક કાકા નાશિક પાસે દ્રાક્ષ ઉગાડે છે.
+common-mistakes,village,pattern,2,The sarpanch answered every question about the new well.,,,,
+common-mistakes,village,pattern,4,Gopal has lived in this village since he was a child.,,,,
+common-mistakes,village,pattern,7,One of the farmers has a new tractor.,,,,
+modals-past,village,example,1,We should have sown the seeds before the rain.,Humein baarish se pehle beej bo dene chahiye the.,हमें बारिश से पहले बीज बो देने चाहिए थे।,आम्ही पावसाआधी बिया पेरायला हव्या होत्या.,અમારે વરસાદ પહેલાં બીજ વાવી દેવા જોઈતા હતા.
+modals-past,village,example,3,"The field is wet, so it must have rained at night.","Khet geela hai, isliye raat mein baarish hui hogi.","खेत गीला है, इसलिए रात में बारिश हुई होगी।","शेत ओले आहे, म्हणजे रात्री पाऊस पडला असावा.","ખેતર ભીનું છે, એટલે રાત્રે વરસાદ પડ્યો હશે."
+modals-past,village,example,2,You could have called me before taking the cow to the mandi.,Tum gaay ko mandi le jaane se pehle mujhe phone kar sakte the.,तुम गाय को mandi ले जाने से पहले मुझे फ़ोन कर सकते थे।,गाय mandi ला नेण्यापूर्वी तू मला फोन करू शकला असतास.,તમે ગાયને mandi લઈ જતાં પહેલાં મને ફોન કરી શકતા હતા.
+modals-past,village,example,6,Raju can't have sold the buffalo; it is still in the shed.,Raju ne bhains nahi bechi hogi; woh abhi bhi shed mein hai.,राजू ने भैंस नहीं बेची होगी; वह अभी भी shed में है।,राजूने म्हैस विकली नसेल; ती अजून गोठ्यात आहे.,રાજુએ ભેંસ વેચી નહીં હોય; તે હજી shed માં છે.
+modals-past,village,pattern,4,The crop must have dried in the heat.,,,,
+modals-past,village,pattern,5,You shouldn't have left the cows in the sun.,,,,
+wishes,village,example,1,I wish I had a tractor of my own.,Kaash mere paas apna tractor hota.,काश मेरे पास अपना tractor होता।,काश माझ्याकडे स्वतःचा tractor असता.,કાશ મારી પાસે મારું પોતાનું tractor હોત.
+wishes,village,example,6,I wish it would rain soon; the fields are very dry.,Kaash jaldi baarish ho jaye; khet bahut sookhe hain.,काश जल्दी बारिश हो जाए; खेत बहुत सूखे हैं।,लवकर पाऊस पडू दे; शेते खूप कोरडी आहेत.,કાશ જલદી વરસાદ પડે; ખેતરો બહુ સુકાયેલાં છે.
+wishes,village,example,4,I wish we had saved some seeds from last year.,Kaash humne pichhle saal ke kuchh beej bacha liye hote.,काश हमने पिछले साल के कुछ बीज बचा लिए होते।,आम्ही गेल्या वर्षीचे काही बियाणे राखून ठेवले असते तर बरे झाले असते.,કાશ અમે ગયા વર્ષનાં થોડાં બીજ બચાવી રાખ્યાં હોત.
+wishes,village,example,2,Grandfather wishes he could walk to the fair again.,Dadaji chahte hain ki kaash woh phir se paidal mele tak ja paate.,दादाजी चाहते हैं कि काश वे फिर से पैदल मेले तक जा पाते।,"आजोबांना वाटते, पुन्हा चालत जत्रेला जाता आले असते तर!",દાદાજીને થાય છે કે કાશ તે ફરી ચાલીને મેળા સુધી જઈ શકતા હોત.
+wishes,village,pattern,3,I wish I had a bigger field.,,,,
+wishes,village,pattern,5,I wish I had sown the seeds earlier.,,,,
+wishes,village,pattern,7,I wish my brother would help in the field.,,,,
+phrasal-verbs,village,example,4,Grandmother looks after the cows and the calves.,Dadi gaayon aur bachhdon ki dekhbhaal karti hain.,दादी गायों और बछड़ों की देखभाल करती हैं।,आजी गायी आणि वासरांची काळजी घेते.,દાદી ગાયો અને વાછરડાંની સંભાળ રાખે છે.
+phrasal-verbs,village,example,3,Please turn off the pump when the tank is full.,Tanki bhar jaaye to pump band kar dena.,टंकी भर जाए तो pump बंद कर देना।,टाकी भरली की pump बंद कर.,ટાંકી ભરાઈ જાય એટલે pump બંધ કરજો.
+phrasal-verbs,village,example,2,The farmers have run out of water for the fields.,Kisanon ke paas khet ke liye paani khatam ho gaya hai.,किसानों के पास खेतों के लिए पानी खत्म हो गया है।,शेतकऱ्यांकडे शेतांसाठी पाणी संपले आहे.,ખેડૂતો પાસે ખેતરો માટે પાણી ખૂટી ગયું છે.
+phrasal-verbs,village,example,1,They called off the village fair because of heavy rain.,Bhaari baarish ki wajah se unhone gaon ka mela radd kar diya.,भारी बारिश की वजह से उन्होंने गाँव का मेला रद्द कर दिया।,मुसळधार पावसामुळे त्यांनी गावची जत्रा रद्द केली.,ભારે વરસાદને કારણે તેમણે ગામનો મેળો રદ કર્યો.
+phrasal-verbs,village,pattern,5,"The tank is full, so turn it off.",,,,
+phrasal-verbs,village,pattern,6,I came across an old plough in the shed.,,,,
+phrasal-verbs,village,pattern,7,We look forward to seeing the village fair.,,,,
+choosing-tenses,village,example,2,Farmers usually start work at five in the morning.,Kisan aam taur par subah paanch baje kaam shuru karte hain.,किसान आम तौर पर सुबह पाँच बजे काम शुरू करते हैं।,शेतकरी साधारणपणे सकाळी पाच वाजता काम सुरू करतात.,ખેડૂતો સામાન્ય રીતે સવારે પાંચ વાગ્યે કામ શરૂ કરે છે.
+choosing-tenses,village,example,1,Tomorrow we will take the wheat to the mandi.,Kal hum gehun mandi le jaayenge.,कल हम गेहूँ मंडी ले जाएँगे।,उद्या आम्ही गहू मंडईत घेऊन जाऊ.,કાલે અમે ઘઉં મંડીમાં લઈ જઈશું.
+choosing-tenses,village,example,3,We sold our cotton at the mandi two days ago.,Humne do din pehle mandi mein apni kapas bechi.,हमने दो दिन पहले mandi में अपना कपास बेचा।,आम्ही दोन दिवसांपूर्वी mandi मध्ये आपला कापूस विकला.,અમે બે દિવસ પહેલાં mandi માં અમારો કપાસ વેચ્યો.
+choosing-tenses,village,example,4,"By the time the rain started, we had already covered the hay.",Baarish shuru hone tak humne bhoosa dhak liya tha.,बारिश शुरू होने तक हम भूसा ढक चुके थे।,पाऊस सुरू होईपर्यंत आम्ही भुसा झाकून ठेवला होता.,વરસાદ શરૂ થયો ત્યાં સુધીમાં અમે ભૂસું ઢાંકી દીધું હતું.
+choosing-tenses,village,pattern,5,I saw the new tractor two days ago.,,,,
+choosing-tenses,village,pattern,6,Our family has lived in this village since 1990.,,,,
+choosing-tenses,village,pattern,7,"By the time we reached the field, the sun had set.",,,,
+polite-english,village,example,1,Could you please show me the way to the mandi?,Kya aap mujhe mandi ka raasta bata sakte hain?,क्या आप मुझे mandi का रास्ता बता सकते हैं?,तुम्ही मला mandi चा रस्ता दाखवू शकाल का?,શું તમે મને mandi નો રસ્તો બતાવી શકો?
+polite-english,village,example,2,Would you mind lending me your bullock cart tomorrow?,Kya aapko bura lagega agar main kal aapki bailgaadi le loon?,क्या आपको बुरा लगेगा अगर मैं कल आपकी बैलगाड़ी ले लूँ?,उद्या तुमची बैलगाडी घेतली तर चालेल का?,કાલે તમારી બળદગાડી લઈ જાઉં તો ચાલશે?
+polite-english,village,example,4,Would you like some fresh buttermilk?,Kya aap thodi taazi chhaachh lenge?,क्या आप थोड़ी ताज़ा छाछ लेंगे?,तुम्ही थोडे ताजे ताक घ्याल का?,તમે થોડી તાજી છાશ લેશો?
+polite-english,village,example,3,"May I draw some water from your well, please?",Kya main aapke kuen se thoda paani nikaal loon?,क्या मैं आपके कुएँ से थोड़ा पानी निकाल लूँ?,मी तुमच्या विहिरीतून थोडे पाणी काढू का?,હું તમારા કૂવામાંથી થોડું પાણી કાઢું?
+polite-english,village,pattern,5,Could you please tell the sarpanch about the meeting?,,,,
+polite-english,village,pattern,6,Would you mind opening the gate for the cows?,,,,
+polite-english,village,pattern,7,Would you like to join us at the village fair?,,,,
+confusing-pairs,village,example,1,The sarpanch told us the good news about the new road.,Sarpanch ne humein naye raste ki khushkhabri batayi.,सरपंच ने हमें नई सड़क की खुशखबरी बताई।,सरपंचांनी आम्हाला नवीन रस्त्याची खुशखबर सांगितली.,સરપંચે અમને નવા રસ્તાના સારા સમાચાર કહ્યા.
+confusing-pairs,village,example,3,Can I borrow your plough until Monday?,Kya main somvaar tak aapka hal le sakta hoon?,क्या मैं सोमवार तक आपका हल ले सकता हूँ?,मी सोमवारपर्यंत तुमचा नांगर घेऊ शकतो का?,શું હું સોમવાર સુધી તમારું હળ લઈ શકું?
+confusing-pairs,village,example,4,Our hens lay eggs every morning in the shed.,Hamari murgiyan roz subah shed mein ande deti hain.,हमारी मुर्गियाँ रोज़ सुबह shed में अंडे देती हैं।,आमच्या कोंबड्या रोज सकाळी shed मध्ये अंडी घालतात.,અમારી મરઘીઓ રોજ સવારે shed માં ઈંડાં મૂકે છે.
+confusing-pairs,village,example,5,"It's a deep well, and its water stays cool all summer.","Yeh gehra kuaan hai, aur iska paani poori garmi thanda rehta hai.","यह गहरा कुआँ है, और इसका पानी पूरी गर्मी ठंडा रहता है।",ही खोल विहीर आहे आणि तिचे पाणी सगळा उन्हाळा थंड राहते.,આ ઊંડો કૂવો છે અને એનું પાણી આખો ઉનાળો ઠંડું રહે છે.
+confusing-pairs,village,pattern,2,The postman told me the news and said hello.,,,,
+confusing-pairs,village,pattern,6,The vet's advice will affect how we feed the cows.,,,,
+confusing-pairs,village,pattern,7,Can I borrow your bucket for the well?,,,,
+formal-connectors,village,example,1,"The harvest was good. However, the prices at the mandi were low.",Fasal achhi hui. Lekin mandi mein daam kam the.,फसल अच्छी हुई। लेकिन mandi में दाम कम थे।,पीक चांगले आले. मात्र mandi मध्ये भाव कमी होते.,પાક સારો થયો. પરંતુ mandi માં ભાવ ઓછા હતા.
+formal-connectors,village,example,2,"Even though the road was muddy, the bullock carts reached the fair.","Sadak par keechad tha, phir bhi bailgaadiyan mele tak pahunch gayin.","सड़क पर कीचड़ था, फिर भी बैलगाड़ियाँ मेले तक पहुँच गईं।","रस्त्यावर चिखल होता, तरीही बैलगाड्या जत्रेपर्यंत पोहोचल्या.","રસ્તા પર કાદવ હતો, છતાં બળદગાડીઓ મેળા સુધી પહોંચી ગઈ."
+formal-connectors,village,example,4,"Unless it rains soon, the crop will fail; therefore, we are digging a well.","Agar jaldi baarish nahi hui, to fasal kharab ho jaayegi; isliye hum kuaan khod rahe hain.","अगर जल्दी बारिश नहीं हुई, तो फ़सल ख़राब हो जाएगी; इसलिए हम कुआँ खोद रहे हैं।",लवकर पाऊस पडला नाही तर पीक बिघडेल; म्हणून आम्ही विहीर खोदत आहोत.,જલદી વરસાદ નહીં પડે તો પાક બગડશે; તેથી અમે કૂવો ખોદી રહ્યા છીએ.
+formal-connectors,village,example,3,The panchayat shifted the fair because of the heavy rain.,Tez baarish ki wajah se panchayat ne mela doosri jagah kar diya.,तेज़ बारिश की वजह से पंचायत ने मेला दूसरी जगह कर दिया।,जोरदार पावसामुळे पंचायतीने जत्रा दुसरीकडे हलवली.,ભારે વરસાદને કારણે પંચાયતે મેળો બીજી જગ્યાએ ખસેડ્યો.
+formal-connectors,village,pattern,5,"The fields were dry. However, the well still had water.",,,,
+formal-connectors,village,pattern,6,"Although the harvest was small, the farmers were happy.",,,,
+formal-connectors,village,pattern,7,"Despite the heat, the children played near the pond.",,,,
+natural-english,village,example,3,I fed the cows this morning before the sun came up.,Maine aaj subah suraj nikalne se pehle gaayon ko chara diya.,मैंने आज सुबह सूरज निकलने से पहले गायों को चारा दिया।,मी आज सकाळी सूर्य उगवण्यापूर्वी गायींना चारा दिला.,મેં આજે સવારે સૂર્ય ઊગતાં પહેલાં ગાયોને ચારો નાખ્યો.
+natural-english,village,example,4,"Hello, I'm Savita from the village dairy.","Namaste, main Savita hoon, gaon ki dairy se.","नमस्ते, मैं सविता हूँ, गाँव की dairy से।","नमस्कार, मी सविता, गावच्या dairy मधून.","નમસ્તે, હું સવિતા છું, ગામની dairy માંથી."
+natural-english,village,example,1,Can we bring the panchayat meeting forward to Friday?,"Kya hum panchayat ki baithak ko pehle, shukravaar ko, rakh sakte hain?","क्या हम पंचायत की बैठक को पहले, शुक्रवार को, रख सकते हैं?","आपण पंचायतीची बैठक लवकर, शुक्रवारी, घेऊ शकतो का?","શું આપણે પંચાયતની બેઠક વહેલી, શુક્રવારે, રાખી શકીએ?"
+natural-english,village,example,2,Please let me know when the seeds reach the village shop.,Beej gaon ki dukaan par aa jaayein to mujhe bata dena.,बीज गाँव की दुकान पर आ जाएँ तो मुझे बता देना।,बियाणे गावच्या दुकानात आले की मला कळवा.,બીજ ગામની દુકાને આવી જાય તો મને જણાવજો.
+natural-english,village,pattern,5,It rained heavily last night.,,,,
+natural-english,village,pattern,6,"Hi, I'm Kavita from the dairy co-operative.",,,,
+natural-english,village,pattern,7,I'll get back to you after the mandi opens.,,,,
+embedded-questions,village,example,1,Can you tell me where the nearest mandi is?,Kya aap bata sakte hain ki sabse paas ki mandi kahan hai?,क्या आप बता सकते हैं कि सबसे पास की mandi कहाँ है?,सर्वात जवळची mandi कुठे आहे ते सांगाल का?,શું તમે કહી શકો કે સૌથી નજીકની mandi ક્યાં છે?
+embedded-questions,village,example,3,Do you know what time the bus to the village leaves?,Kya aapko pata hai gaon ki bus kitne baje nikalti hai?,क्या आपको पता है गाँव की बस कितने बजे निकलती है?,गावाला जाणारी बस किती वाजता सुटते ते तुम्हाला माहीत आहे का?,શું તમને ખબર છે કે ગામની બસ કેટલા વાગ્યે નીકળે છે?
+embedded-questions,village,example,4,I wonder whether the monsoon will come early this year.,Pata nahi is saal monsoon jaldi aayega ya nahi.,पता नहीं इस साल मानसून जल्दी आएगा या नहीं।,यंदा मान्सून लवकर येईल की नाही कोण जाणे.,ખબર નથી આ વર્ષે ચોમાસું વહેલું આવશે કે નહીં.
+embedded-questions,village,example,6,I don't know why the pump is not working.,Mujhe nahi pata pump kyon kaam nahi kar raha.,मुझे नहीं पता pump क्यों काम नहीं कर रहा।,pump का चालत नाही हे मला माहीत नाही.,pump કેમ ચાલતો નથી તે મને ખબર નથી.
+embedded-questions,village,pattern,2,Do you know where the sarpanch lives?,,,,
+embedded-questions,village,pattern,5,I'm not sure if the well has enough water.,,,,
+modals-deduction,village,example,6,"Gopal is still in the field, so he can't be at home.","Gopal abhi bhi khet mein hai, isliye woh ghar par nahi ho sakta.","गोपाल अभी भी खेत में है, इसलिए वह घर पर नहीं हो सकता।","गोपाळ अजून शेतातच आहे, म्हणून तो घरी असू शकत नाही.","ગોપાલ હજી ખેતરમાં છે, એટલે એ ઘરે ન હોઈ શકે."
+modals-deduction,village,example,2,Dark clouds are coming. It might be a storm tonight.,Kaale baadal aa rahe hain. Aaj raat toofan ho sakta hai.,काले बादल आ रहे हैं। आज रात तूफ़ान हो सकता है।,काळे ढग येत आहेत. आज रात्री वादळ होऊ शकते.,કાળાં વાદળ આવી રહ્યાં છે. આજે રાત્રે તોફાન આવી શકે છે.
+modals-deduction,village,example,1,Sita worked in the field all day. She must be very tired.,Sita ne din bhar khet mein kaam kiya. Woh bahut thaki hogi.,सीता ने दिन भर खेत में काम किया। वह बहुत थकी होगी।,सीताने दिवसभर शेतात काम केले. ती खूप थकली असेल.,સીતાએ આખો દિવસ ખેતરમાં કામ કર્યું. તે બહુ થાકી હશે.
+modals-deduction,village,example,4,Listen to the drums. The fair must be starting.,Dhol suno. Mela shuru ho raha hoga.,ढोल सुनो। मेला शुरू हो रहा होगा।,ढोल ऐका. जत्रा सुरू होत असेल.,ઢોલ સાંભળો. મેળો શરૂ થઈ રહ્યો હશે.
+modals-deduction,village,pattern,3,The tractor is not here. Ramu might be at the mandi.,,,,
+modals-deduction,village,pattern,5,The pump is running. Dada must be watering the fields.,,,,
+countable-uncountable,village,example,1,The agriculture officer gave the farmers useful information about seeds.,Krishi adhikari ne kisanon ko beejon ke baare mein upyogi jaankari di.,कृषि अधिकारी ने किसानों को बीजों के बारे में उपयोगी जानकारी दी।,कृषी अधिकाऱ्याने शेतकऱ्यांना बियाण्यांबद्दल उपयुक्त माहिती दिली.,કૃષિ અધિકારીએ ખેડૂતોને બીજ વિશે ઉપયોગી માહિતી આપી.
+countable-uncountable,village,example,2,The news about the good harvest made everyone happy.,Achhi fasal ki khabar se sab khush ho gaye.,अच्छी फसल की खबर से सब खुश हो गए।,चांगल्या पिकाच्या बातमीने सर्वजण आनंदी झाले.,સારા પાકના સમાચારથી બધા ખુશ થઈ ગયા.
+countable-uncountable,village,example,4,"There is less water in the pond this year, so fewer birds visit it.","Is saal talab mein kam paani hai, isliye kam pakshi aate hain.","इस साल तालाब में कम पानी है, इसलिए कम पक्षी आते हैं।","यंदा तलावात कमी पाणी आहे, म्हणून कमी पक्षी येतात.","આ વર્ષે તળાવમાં ઓછું પાણી છે, એટલે ઓછાં પક્ષીઓ આવે છે."
+countable-uncountable,village,example,6,We had two teas at the village stall after a long day in the field.,Khet mein lambe din ke baad humne gaon ki tapri par do chai pi.,खेत में लंबे दिन के बाद हमने गाँव की टपरी पर दो चाय पी।,शेतात दिवसभर काम केल्यानंतर आम्ही गावच्या टपरीवर दोन चहा प्यायलो.,ખેતરમાં લાંબા દિવસ પછી અમે ગામની ટપરી પર બે ચા પીધી.
+countable-uncountable,village,pattern,3,The vet gave us some information about cattle food.,,,,
+countable-uncountable,village,pattern,5,"There was less rain this year, so fewer farmers planted cotton.",,,,
+dependent-prepositions,village,example,7,Meera is good at growing vegetables and proud of her garden.,Meera sabziyan ugane mein achhi hai aur apne bageeche par garv karti hai.,मीरा सब्ज़ियाँ उगाने में अच्छी है और अपने बगीचे पर गर्व करती है।,मीरा भाज्या पिकवण्यात हुशार आहे आणि तिला आपल्या बागेचा अभिमान आहे.,મીરા શાકભાજી ઉગાડવામાં હોશિયાર છે અને પોતાના બગીચા પર ગર્વ કરે છે.
+dependent-prepositions,village,example,1,Farmers depend on the monsoon for their crops.,Kisan apni fasal ke liye monsoon par nirbhar hain.,किसान अपनी फसल के लिए मानसून पर निर्भर हैं।,शेतकरी आपल्या पिकांसाठी मान्सूनवर अवलंबून असतात.,ખેડૂતો પોતાના પાક માટે ચોમાસા પર આધાર રાખે છે.
+dependent-prepositions,village,example,6,We reached the village before sunset.,Hum suraj dhalne se pehle gaon pahunch gaye.,हम सूरज ढलने से पहले गाँव पहुँच गए।,आम्ही सूर्यास्ताआधी गावात पोहोचलो.,અમે સૂર્યાસ્ત પહેલાં ગામ પહોંચી ગયા.
+dependent-prepositions,village,example,5,The farmers arrived at the mandi early and agreed on a fair price.,Kisan subah-subah mandi pahunche aur ek uchit daam par sahmat hue.,किसान सुबह-सुबह मंडी पहुँचे और एक उचित दाम पर सहमत हुए।,शेतकरी सकाळीच मंडईत पोहोचले आणि योग्य भावावर सहमत झाले.,ખેડૂતો વહેલી સવારે મંડીમાં પહોંચ્યા અને વાજબી ભાવ પર સહમત થયા.
+dependent-prepositions,village,pattern,2,Gopal is interested in organic farming and proud of his cows.,,,,
+dependent-prepositions,village,pattern,3,Dadi is listening to the weather news on the radio.,,,,
+dependent-prepositions,village,pattern,4,We need a solution to the water problem.,,,,
+reporting-verbs,village,example,1,The sarpanch promised to repair the village road.,Sarpanch ne gaon ki sadak theek karane ka vaada kiya.,सरपंच ने गाँव की सड़क ठीक कराने का वादा किया।,सरपंचांनी गावचा रस्ता दुरुस्त करण्याचे आश्वासन दिले.,સરપંચે ગામનો રસ્તો સુધારવાનું વચન આપ્યું.
+reporting-verbs,village,example,3,The officer advised the farmers to use less water.,Adhikari ne kisanon ko kam paani use karne ki salaah di.,अधिकारी ने किसानों को कम पानी इस्तेमाल करने की सलाह दी।,अधिकाऱ्याने शेतकऱ्यांना कमी पाणी वापरण्याचा सल्ला दिला.,અધિકારીએ ખેડૂતોને ઓછું પાણી વાપરવાની સલાહ આપી.
+reporting-verbs,village,example,5,Ravi suggested selling the wheat at the mandi.,Ravi ne gehun mandi mein bechne ka sujhav diya.,रवि ने गेहूँ mandi में बेचने का सुझाव दिया।,रविने गहू mandi मध्ये विकण्याची सूचना केली.,રવિએ ઘઉં mandi માં વેચવાનું સૂચન કર્યું.
+reporting-verbs,village,example,6,Meena apologised for being late to the panchayat meeting.,Meena ne panchayat ki baithak mein der se aane ke liye maafi maangi.,मीना ने पंचायत की बैठक में देर से आने के लिए माफ़ी माँगी।,मीनाने पंचायतीच्या बैठकीला उशिरा आल्याबद्दल माफी मागितली.,મીનાએ પંચાયતની બેઠકમાં મોડા આવવા બદલ માફી માંગી.
+reporting-verbs,village,pattern,2,Our neighbour offered to lend us his bullocks.,,,,
+reporting-verbs,village,pattern,4,The sarpanch reminded the villagers to save water.,,,,
+reporting-verbs,village,pattern,7,Dadi thanked the boys for helping with the harvest.,,,,
+had-better-would-rather,village,example,1,You'd better cover the wheat; it is going to rain.,Tumhe gehun dhak dena chahiye; baarish hone wali hai.,तुम्हें गेहूँ ढक देना चाहिए; बारिश होने वाली है।,तू गहू झाकून ठेव; पाऊस पडणार आहे.,તમારે ઘઉં ઢાંકી દેવા જોઈએ; વરસાદ પડવાનો છે.
+had-better-would-rather,village,example,3,I'd rather work in the field than sit in an office.,Mujhe office mein baithne se zyada khet mein kaam karna pasand hai.,मुझे office में बैठने से ज़्यादा खेत में काम करना पसंद है।,मला office मध्ये बसण्यापेक्षा शेतात काम करायला आवडते.,મને office માં બેસવા કરતાં ખેતરમાં કામ કરવું વધુ ગમે છે.
+had-better-would-rather,village,example,5,Grandfather prefers fresh buttermilk to cold drinks in summer.,Dadaji ko garmiyon mein cold drink se zyada taazi chhaachh pasand hai.,दादाजी को गर्मियों में cold drink से ज़्यादा ताज़ी छाछ पसंद है।,आजोबांना उन्हाळ्यात cold drink पेक्षा ताजे ताक आवडते.,દાદાજીને ઉનાળામાં cold drink કરતાં તાજી છાશ વધુ ગમે છે.
+had-better-would-rather,village,example,6,It's time we left for the field; the sun is rising.,Ab humein khet ke liye nikalna chahiye; suraj nikal raha hai.,अब हमें खेत के लिए निकलना चाहिए; सूरज निकल रहा है।,आता आपण शेतावर निघायला हवे; सूर्य उगवत आहे.,હવે આપણે ખેતરે નીકળવું જોઈએ; સૂરજ ઊગી રહ્યો છે.
+had-better-would-rather,village,pattern,2,"We'd better hurry, or we'll miss the mandi bus.",,,,
+had-better-would-rather,village,pattern,4,I'd rather walk to the field than wait for the tractor.,,,,
+had-better-would-rather,village,pattern,7,It's high time we sowed the seeds.,,,,
+mixed-conditionals,village,example,1,"If Grandfather had bought the field near the pond, we would have water now.","Agar Dadaji ne talab ke paas wala khet kharida hota, to aaj humare paas paani hota.","अगर दादाजी ने तालाब के पास वाला खेत खरीदा होता, तो आज हमारे पास पानी होता।",आजोबांनी तलावाजवळचे शेत घेतले असते तर आज आपल्याकडे पाणी असते.,"જો દાદાજીએ તળાવ પાસેનું ખેતર ખરીદ્યું હોત, તો આજે અમારી પાસે પાણી હોત."
+mixed-conditionals,village,example,3,"If Raju were more careful, he would not have lost the calf.","Agar Raju zyada saavdhaan hota, to uska bachhda kho nahi jaata.","अगर राजू ज़्यादा सावधान होता, तो उसका बछड़ा नहीं खोता।",राजू जास्त सावध असता तर त्याचे वासरू हरवले नसते.,"જો રાજુ વધુ સાવચેત હોત, તો તેનું વાછરડું ખોવાયું ન હોત."
+mixed-conditionals,village,example,5,You can use my tractor as long as you return it by evening.,"Tum mera tractor le sakte ho, bas shaam tak wapas kar do.","तुम मेरा tractor ले सकते हो, बस शाम तक लौटा देना।","तू माझा tractor घेऊ शकतोस, फक्त संध्याकाळपर्यंत परत कर.","તમે મારું tractor લઈ શકો છો, બસ સાંજ સુધીમાં પાછું આપી દેજો."
+mixed-conditionals,village,example,6,Take a raincoat to the field in case it rains.,"Khet par raincoat le jao, kya pata baarish ho jaye.","खेत पर raincoat ले जाओ, क्या पता बारिश हो जाए।","शेतावर raincoat घेऊन जा, कदाचित पाऊस पडेल.","ખેતરે raincoat લઈ જાઓ, કદાચ વરસાદ પડે."
+mixed-conditionals,village,pattern,2,"If we had dug a borewell last year, we would have water now.",,,,
+mixed-conditionals,village,pattern,4,"If I knew the way, I would have reached the fair on time.",,,,
+mixed-conditionals,village,pattern,7,I'll keep the hay covered in case it rains.,,,,
+participle-clauses,village,example,2,"Walking to the field, Raju saw a peacock near the well.",Khet ki taraf jaate hue Raju ne kuen ke paas ek mor dekha.,खेत की ओर जाते हुए राजू ने कुएँ के पास एक मोर देखा।,शेताकडे जाताना राजूने विहिरीजवळ एक मोर पाहिला.,ખેતર તરફ જતાં રાજુએ કૂવા પાસે એક મોર જોયો.
+participle-clauses,village,example,4,"Having finished the sowing, the farmers went home for lunch.",Buwai khatam karke kisan khana khane ghar chale gaye.,बुवाई खत्म करके किसान खाना खाने घर चले गए।,पेरणी संपवून शेतकरी जेवायला घरी गेले.,વાવણી પૂરી કરીને ખેડૂતો જમવા ઘરે ગયા.
+participle-clauses,village,example,1,"Feeling tired after the harvest, Dada slept early.",Katai ke baad thake hone ke kaaran Dada jaldi so gaye.,कटाई के बाद थके होने के कारण दादा जल्दी सो गए।,कापणीनंतर थकल्यामुळे दादा लवकर झोपले.,લણણી પછી થાકી ગયા હોવાથી દાદા વહેલા સૂઈ ગયા.
+participle-clauses,village,example,6,"Grown in our own field, these vegetables taste very fresh.",Hamare apne khet mein ugaayi gayi yeh sabziyan bahut taazi lagti hain.,हमारे अपने खेत में उगाई गई ये सब्ज़ियाँ बहुत ताज़ी लगती हैं।,आमच्या स्वतःच्या शेतात पिकवलेल्या या भाज्या खूप ताज्या लागतात.,અમારા પોતાના ખેતરમાં ઉગાડેલા આ શાકભાજી બહુ તાજા લાગે છે.
+participle-clauses,village,pattern,3,"Feeling hot, the farmers rested under a neem tree.",,,,
+participle-clauses,village,pattern,5,"Having watered the plants, Meena went home.",,,,
+participle-clauses,village,pattern,7,The temple built near the pond is very old.,,,,
+advanced-passive,village,example,1,It is said that the old well never dries up.,Kaha jaata hai ki yeh purana kuan kabhi nahi sookhta.,कहा जाता है कि यह पुराना कुआँ कभी नहीं सूखता।,असे म्हणतात की ही जुनी विहीर कधीच आटत नाही.,કહેવાય છે કે આ જૂનો કૂવો ક્યારેય સુકાતો નથી.
+advanced-passive,village,example,3,The banyan tree in our village is believed to be 200 years old.,Maana jaata hai ki hamare gaon ka bargad 200 saal purana hai.,माना जाता है कि हमारे गाँव का बरगद 200 साल पुराना है।,आमच्या गावातील वड 200 वर्षांचा आहे असे मानले जाते.,એવું મનાય છે કે અમારા ગામનો વડ 200 વર્ષ જૂનો છે.
+advanced-passive,village,example,5,The seeds must be sown before the first rain.,Beej pehli baarish se pehle bone chahiye.,बीज पहली बारिश से पहले बोने चाहिए।,बिया पहिल्या पावसाआधी पेरल्या पाहिजेत.,બીજ પહેલા વરસાદ પહેલાં વાવવા જોઈએ.
+advanced-passive,village,example,6,The farmer left the mandi without being paid for his wheat.,Kisan apne gehun ke paise liye bina mandi se laut gaya.,किसान अपने गेहूँ के पैसे लिए बिना मंडी से लौट गया।,शेतकरी गव्हाचे पैसे न मिळता मंडईतून परत गेला.,ખેડૂત પોતાના ઘઉંના પૈસા મળ્યા વિના મંડીમાંથી પાછો ગયો.
+advanced-passive,village,pattern,2,It is expected that the mandi will open on Monday.,,,,
+advanced-passive,village,pattern,4,The pond is believed to have been dug 100 years ago.,,,,
+advanced-passive,village,pattern,7,The pump needs to be checked before sowing.,,,,
+inversion-emphasis,village,example,1,Never have I seen such a big harvest.,Maine aisi badi fasal kabhi nahi dekhi.,मैंने ऐसी बड़ी फसल कभी नहीं देखी।,मी एवढे मोठे पीक कधीच पाहिले नाही.,મેં આટલો મોટો પાક ક્યારેય જોયો નથી.
+inversion-emphasis,village,example,2,Rarely does it rain in our village before June.,Hamare gaon mein June se pehle shayad hi baarish hoti hai.,हमारे गाँव में जून से पहले शायद ही बारिश होती है।,आमच्या गावात जूनआधी क्वचितच पाऊस पडतो.,અમારા ગામમાં જૂન પહેલાં ભાગ્યે જ વરસાદ પડે છે.
+inversion-emphasis,village,example,7,"We did sow the seeds early, and the crop looks so green!","Humne beej jaldi hi boye the, aur fasal kitni hari dikh rahi hai!","हमने बीज जल्दी ही बोए थे, और फ़सल कितनी हरी दिख रही है!",आम्ही बियाणे लवकरच पेरले होते आणि पीक किती हिरवे दिसतेय!,અમે બીજ વહેલાં જ વાવ્યાં હતાં અને પાક કેટલો લીલો દેખાય છે!
+inversion-emphasis,village,example,5,"Should you need help with the harvest, call us.","Agar katai mein madad chahiye ho, to humein phone karo.","अगर कटाई में मदद चाहिए हो, तो हमें फ़ोन करो।",कापणीत मदत हवी असेल तर आम्हाला फोन करा.,"જો લણણીમાં મદદ જોઈએ, તો અમને ફોન કરો."
+inversion-emphasis,village,pattern,3,Seldom do the farmers sleep late at harvest time.,,,,
+inversion-emphasis,village,pattern,4,Hardly had we sown the seeds when it began to rain.,,,,
+inversion-emphasis,village,pattern,6,"Had I known about the storm, I would have covered the hay.",,,,
+cleft-sentences,village,example,1,It was my grandfather who planted this mango tree.,Yeh aam ka ped mere dadaji ne hi lagaya tha.,यह आम का पेड़ मेरे दादाजी ने ही लगाया था।,हे आंब्याचे झाड माझ्या आजोबांनीच लावले होते.,આ કેરીનું ઝાડ મારા દાદાજીએ જ વાવ્યું હતું.
+cleft-sentences,village,example,2,It was in June that the monsoon reached our village.,Hamare gaon mein monsoon June mein hi pahuncha tha.,हमारे गाँव में मानसून जून में ही पहुँचा था।,आमच्या गावात मान्सून जूनमध्येच पोहोचला होता.,અમારા ગામમાં ચોમાસું જૂનમાં જ પહોંચ્યું હતું.
+cleft-sentences,village,example,5,What the farmers need is a fair price for their crops.,Kisanon ko sabse zyada apni fasal ka uchit daam chahiye.,किसानों को सबसे ज़्यादा अपनी फसल का उचित दाम चाहिए।,शेतकऱ्यांना सर्वात जास्त गरज आहे ती त्यांच्या पिकाला योग्य भाव मिळण्याची.,ખેડૂતોને સૌથી વધુ જરૂર પોતાના પાક માટે વાજબી ભાવની છે.
+cleft-sentences,village,example,4,It's my parents who work in the field every day.,Roz khet mein kaam mere mummy-papa hi karte hain.,रोज़ खेत में काम मेरे मम्मी-पापा ही करते हैं।,रोज शेतात काम माझे आई-वडीलच करतात.,રોજ ખેતરમાં કામ મારા મમ્મી-પપ્પા જ કરે છે.
+cleft-sentences,village,pattern,3,It was Sunita who drove the tractor to the mandi.,,,,
+cleft-sentences,village,pattern,6,What I need is a cool glass of buttermilk.,,,,
+cleft-sentences,village,pattern,7,The thing that worries me is the lack of rain.,,,,
+quantifiers-determiners,village,example,2,Each of the farmers got a bag of seeds.,Har kisan ko beejon ka ek thaila mila.,हर किसान को बीजों का एक थैला मिला।,प्रत्येक शेतकऱ्याला बियाण्यांची एक पिशवी मिळाली.,દરેક ખેડૂતને બીજની એક થેલી મળી.
+quantifiers-determiners,village,example,1,Every house in our village has a cow or a buffalo.,Hamare gaon ke har ghar mein gaay ya bhains hai.,हमारे गाँव के हर घर में गाय या भैंस है।,आमच्या गावातील प्रत्येक घरात गाय किंवा म्हैस आहे.,અમારા ગામના દરેક ઘરમાં ગાય કે ભેંસ છે.
+quantifiers-determiners,village,example,6,"Most of the villagers work all day, but few have a holiday.","Zyadatar gaonwale poora din kaam karte hain, lekin bahut kam logon ko chhutti milti hai.","ज़्यादातर गाँव वाले पूरे दिन काम करते हैं, लेकिन बहुत कम लोगों को छुट्टी मिलती है।","बहुतेक गावकरी दिवसभर काम करतात, पण फार थोड्यांना सुट्टी मिळते.","મોટા ભાગના ગામલોકો આખો દિવસ કામ કરે છે, પણ બહુ ઓછાને રજા મળે છે."
+quantifiers-determiners,village,example,4,Both the wheat and the mustard grow well in winter.,Gehun aur sarson dono sardiyon mein achhe ugte hain.,गेहूँ और सरसों दोनों सर्दियों में अच्छे उगते हैं।,गहू आणि मोहरी दोन्ही हिवाळ्यात चांगले पिकतात.,ઘઉં અને સરસવ બંને શિયાળામાં સારા ઊગે છે.
+quantifiers-determiners,village,pattern,3,Every one of the villagers came to the fair.,,,,
+quantifiers-determiners,village,pattern,5,Either Ramu or Sita will drive the tractor.,,,,
