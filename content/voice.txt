@@ -1,7 +1,7 @@
 The voice
-NavGurukul's Hindi and English voice is free to use and share under the Creative Commons Attribution 4.0 licence (CC BY 4.0). Credit: NavGurukul.
+NavGurukul's Hindi and English voice is free to use and share, but not commercially, under the Creative Commons Attribution-NonCommercial 4.0 licence (CC BY-NC 4.0). Credit: NavGurukul.
 https://huggingface.co/abhishekgupta92/hindi-english-piper-voice
-https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by-nc/4.0/
 
 The engine that reads it
 sherpa-onnx 1.13.8, by the k2-fsa project, under the Apache License 2.0. It contains:
